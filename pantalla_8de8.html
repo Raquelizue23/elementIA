@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Devoluciones · R000145 · Solicitud Cerrada (Etapa 8 de 8)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #F9F9F9;
+      color: #222432;
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 14px;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top banner */
+    .top-banner {
+      background: #FFFFFF;
+      border-bottom: 1px solid #EEEEEF;
+      padding: 0 32px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #222432;
+    }
+    .brand-name {
+      font-size: 24px;
+      font-weight: 500;
+      letter-spacing: -0.5px;
+    }
+    .nav-tabs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      height: 64px;
+    }
+    .nav-tab {
+      display: flex;
+      align-items: center;
+      height: 100%;
+      padding: 0 16px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #00B4E1;
+      border-bottom: 3px solid #00B4E1;
+      text-decoration: none;
+    }
+    .user-badge {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #222432;
+    }
+    .user-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #E4EBF3;
+      color: #223650;
+      font-size: 13px;
+      font-weight: 600;
+      display: grid;
+      place-items: center;
+    }
+
+    /* UX Callout Banner */
+    .ux-notice {
+      background: #223650;
+      color: #FFFFFF;
+      padding: 14px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 13px;
+    }
+    .ux-notice strong {
+      color: #00DBD4;
+    }
+    .ux-chips {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .ux-chip {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 20px;
+      padding: 3px 10px;
+      font-size: 11px;
+      font-weight: 500;
+    }
+
+    /* Main Container */
+    .main-wrap {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px 32px 120px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* Breadcrumbs & Metadata */
+    .top-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+    }
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #6E6F78;
+    }
+    .breadcrumb a {
+      color: #00B4E1;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .meta-indicators {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      color: #6E6F78;
+    }
+    .meta-indicators strong {
+      color: #222432;
+      font-weight: 600;
+    }
+    .kpi-pill {
+      background: #D8FFEE;
+      color: #0E7A55;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* Title Block */
+    .header-card {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .header-info {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .eyebrow-text {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.6px;
+      color: #6E6F78;
+      text-transform: uppercase;
+    }
+    .title-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .main-title {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .chip-closed {
+      background: #D8FFEE;
+      color: #0E7A55;
+      padding: 4px 12px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .header-sub {
+      font-size: 15px;
+      color: #6E6F78;
+    }
+    .header-sub strong {
+      color: #222432;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn-primary {
+      height: 40px;
+      padding: 0 18px;
+      border-radius: 8px;
+      background: #00B4E1;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.15s ease;
+    }
+    .btn-primary:hover { background: #0098be; }
+    .btn-outline {
+      height: 40px;
+      padding: 0 16px;
+      border-radius: 8px;
+      background: #FFFFFF;
+      color: #222432;
+      border: 1px solid #DCDCDE;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.15s ease;
+    }
+    .btn-outline:hover {
+      border-color: #00B4E1;
+      color: #00B4E1;
+    }
+
+    /* Stepper */
+    .stepper-card {
+      background: #FFFFFF;
+      border: 1px solid #E5E5E7;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .stepper-head {
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #EEEEEF;
+    }
+    .stepper-track {
+      padding: 20px 24px 24px;
+      overflow-x: auto;
+    }
+    .stepper-inner {
+      min-width: 900px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+    }
+    .stepper-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 6px;
+      position: relative;
+      z-index: 2;
+      flex: 1;
+    }
+    .step-circle {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #D8FFEE;
+      border: 2px solid #0E7A55;
+      color: #0E7A55;
+      display: grid;
+      place-items: center;
+      font-size: 14px;
+    }
+    .step-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: #222432;
+    }
+    .step-date {
+      font-size: 11px;
+      color: #6E6F78;
+    }
+    .stepper-bar {
+      position: absolute;
+      top: 16px;
+      left: 6%;
+      right: 6%;
+      height: 2px;
+      background: #0E7A55;
+      z-index: 1;
+    }
+
+    /* Main Grid Layout */
+    .grid-layout {
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      gap: 20px;
+      align-items: start;
+    }
+
+    /* Primary Hero Section: ETAPA 8 DE 8 */
+    .closed-hero-card {
+      background: #FFFFFF;
+      border: 1px solid #0E7A55;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(14, 122, 85, 0.08);
+    }
+    .hero-header {
+      background: #F2FBF6;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #D8FFEE;
+    }
+    .hero-header-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .hero-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #0E7A55;
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      flex: none;
+    }
+    .hero-titles {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: #0E7A55;
+      text-transform: uppercase;
+    }
+    .hero-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #222432;
+    }
+    .hero-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* Three Executive Pillars */
+    .executive-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .exec-card {
+      border: 1px solid #E5E5E7;
+      border-radius: 10px;
+      padding: 16px;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .exec-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #EEEEEF;
+      padding-bottom: 8px;
+    }
+    .exec-card-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #6E6F78;
+      text-transform: uppercase;
+    }
+    .exec-card-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 8px;
+    }
+    .tag-blue { background: #E4EBF3; color: #00B4E1; }
+    .tag-green { background: #D8FFEE; color: #0E7A55; }
+    .tag-gray { background: #EEEEEF; color: #6E6F78; }
+
+    .data-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .data-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      font-size: 13px;
+    }
+    .data-label {
+      color: #6E6F78;
+      font-weight: 400;
+      flex: none;
+    }
+    .data-val {
+      font-weight: 500;
+      color: #222432;
+      text-align: right;
+      word-break: break-word;
+    }
+    .data-val.strong-price {
+      font-size: 16px;
+      font-weight: 700;
+      color: #0E7A55;
+    }
+
+    .doc-inline-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #F4F4F5;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 12px;
+      color: #222432;
+      text-decoration: none;
+      border: 1px solid #E5E5E7;
+      transition: border-color 0.15s ease;
+    }
+    .doc-inline-pill:hover {
+      border-color: #00B4E1;
+      color: #00B4E1;
+    }
+
+    /* KPI Highlights Strip */
+    .kpi-strip {
+      background: #FAFAFB;
+      border: 1px solid #E5E5E7;
+      border-radius: 8px;
+      padding: 12px 18px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .kpi-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .kpi-title {
+      font-size: 11px;
+      font-weight: 600;
+      color: #6E6F78;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .kpi-value {
+      font-size: 15px;
+      font-weight: 700;
+      color: #222432;
+    }
+    .kpi-sub {
+      font-size: 11px;
+      color: #0E7A55;
+      font-weight: 500;
+    }
+
+    /* Collapsible Historical Capture Section */
+    .history-card {
+      background: #FFFFFF;
+      border: 1px solid #E5E5E7;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .history-toggle {
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      user-select: none;
+      background: #FFFFFF;
+      transition: background 0.15s ease;
+    }
+    .history-toggle:hover {
+      background: #FAFAFB;
+    }
+    .history-toggle-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .history-badge {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: #EEEEEF;
+      color: #6E6F78;
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .history-toggle-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #222432;
+    }
+    .history-toggle-sub {
+      font-size: 13px;
+      color: #6E6F78;
+    }
+    .history-chevron {
+      transition: transform 0.2s ease;
+    }
+    .history-chevron.open {
+      transform: rotate(180deg);
+    }
+    .history-content {
+      padding: 0 24px 24px;
+      border-top: 1px solid #EEEEEF;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-top: 4px;
+    }
+    .history-section {
+      padding-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .history-section:not(:last-child) {
+      border-bottom: 1px solid #F2F2F3;
+      padding-bottom: 16px;
+    }
+    .history-sec-head {
+      font-size: 13px;
+      font-weight: 600;
+      color: #222432;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .history-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px 24px;
+    }
+    .h-field {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .h-label {
+      font-size: 11px;
+      color: #6E6F78;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+    .h-val {
+      font-size: 13px;
+      color: #222432;
+      font-weight: 500;
+    }
+
+    /* Aside Components */
+    .aside-column {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .aside-card {
+      background: #FFFFFF;
+      border: 1px solid #E5E5E7;
+      border-radius: 12px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .aside-title {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #222432;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .doc-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: #FAFAFB;
+      border: 1px solid #EEEEEF;
+      font-size: 12px;
+    }
+    .doc-info {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .doc-icon {
+      color: #6E6F78;
+      flex: none;
+    }
+    .doc-name-group {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .doc-name {
+      font-weight: 600;
+      color: #222432;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .doc-sub {
+      font-size: 11px;
+      color: #0E7A55;
+    }
+    .doc-action-btn {
+      color: #00B4E1;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 12px;
+      flex: none;
+    }
+    .doc-action-btn:hover { text-decoration: underline; }
+
+    /* Audit & Governance Card */
+    .audit-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      padding: 6px 0;
+      border-bottom: 1px dashed #EEEEEF;
+    }
+    .audit-label { color: #6E6F78; }
+    .audit-val { font-weight: 500; color: #222432; }
+
+    .immutable-seal {
+      background: #F4FBFD;
+      border: 1px solid #C1DEED;
+      border-radius: 8px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      color: #223650;
+    }
+
+    /* Comparison drawer / explanation box */
+    .ux-changes-box {
+      background: #FFFFFF;
+      border: 1px solid #C1DEED;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 4px;
+    }
+    .ux-changes-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #223650;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .ux-points-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 12px 20px;
+      font-size: 12px;
+      color: #426679;
+    }
+    .ux-point-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .ux-bullet {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #D8FFEE;
+      color: #0E7A55;
+      font-size: 11px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex: none;
+      margin-top: 1px;
+    }
+
+    @media (max-width: 992px) {
+      .grid-layout { grid-template-columns: 1fr; }
+      .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Global Bar -->
+  <header class="top-banner">
+    <div class="brand-wrap">
+      <a href="#" class="brand-logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#ABFFFC"></stop>
+              <stop offset=".5" stop-color="#00DBD4"></stop>
+              <stop offset="1" stop-color="#00B4E1"></stop>
+            </linearGradient>
+          </defs>
+          <path d="M15 4.2A11.8 11.8 0 0 0 15 27.8" stroke="url(#lg)" stroke-width="5.2" stroke-linecap="round"></path>
+          <path d="M18.5 7.5A8.6 8.6 0 0 1 18.5 24.5" stroke="url(#lg)" stroke-width="5.2" stroke-linecap="round"></path>
+        </svg>
+        <span class="brand-name">element</span>
+      </a>
+      <nav class="nav-tabs">
+        <a href="#" class="nav-tab">Devoluciones</a>
+      </nav>
+    </div>
+    <div class="user-badge">
+      <span>Ejecutivo Element</span>
+      <div class="user-avatar">DF</div>
+    </div>
+  </header>
+
+  <!-- UX Diagnostic Bar -->
+  <div class="ux-notice">
+    <div>
+      <strong>Propuesta de Experiencia de Usuario (UX) · Etapa 8 de 8:</strong> Vista Ejecutiva de Solicitud Cerrada sin redundancias.
+    </div>
+    <div class="ux-chips">
+      <span class="ux-chip">Cero datos repetidos</span>
+      <span class="ux-chip">Barra lateral reenfocada a expediente</span>
+      <span class="ux-chip">SLA de ciclo corregido</span>
+      <span class="ux-chip">Nomenclatura limpia</span>
+    </div>
+  </div>
+
+  <main class="main-wrap">
+
+    <!-- UX Explanation Box -->
+    <section class="ux-changes-box">
+      <div class="ux-changes-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00B4E1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+        Diagnóstico UX: Mejoras implementadas en esta propuesta para el estatus «Cerrado»
+      </div>
+      <div class="ux-points-grid">
+        <div class="ux-point-item">
+          <span class="ux-bullet">1</span>
+          <div><strong>Eliminación de la triple duplicación:</strong> Se eliminaron las tarjetas redundantes de la barra lateral («Baja de placas y venta» y «Proveedor y patio») que repetían exactamente los mismos 7 campos del bloque central.</div>
+        </div>
+        <div class="ux-point-item">
+          <span class="ux-bullet">2</span>
+          <div><strong>Corrección de la métrica superior:</strong> Se sustituyó <em>«Días hábiles hasta el cierre: 87 días»</em> (incoherente para un caso ya cerrado) por el <strong>Tiempo total de ciclo real (14 días naturales)</strong> y el cumplimiento de SLA.</div>
+        </div>
+        <div class="ux-point-item">
+          <span class="ux-bullet">3</span>
+          <div><strong>Corrección de etiqueta «Proveedor comprador»:</strong> En subasta se desglosa con rigor: <strong>Casa subastadora</strong> (Kavak) y <strong>Lote / Referencia</strong> (#A-2208). Se eliminan los guiones vacíos (—).</div>
+        </div>
+        <div class="ux-point-item">
+          <span class="ux-bullet">4</span>
+          <div><strong>Mental Model de Cierre (Auditoría vs Captura):</strong> El expediente cerrado prioriza el Acta de Cierre y la descarga de documentos validados. El formulario histórico de 7 pasos se agrupa en un acordeón colapsable.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Metadata & Breadcrumb -->
+    <div class="top-meta-row">
+      <div class="breadcrumb">
+        <a href="#">Devoluciones</a>
+        <span>&rsaquo;</span>
+        <strong>R000145</strong>
+      </div>
+      <div class="meta-indicators">
+        <span>Creación: <strong>1 ago 2026</strong></span>
+        <span>Cierre formal: <strong>15 ago 2026, 13:30</strong></span>
+        <span>Tiempo de ciclo: <strong>14 días naturales (10 hábiles)</strong></span>
+        <span class="kpi-pill">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg>
+          Meta SLA ≤ 45 días cumplida
+        </span>
+      </div>
+    </div>
+
+    <!-- Title & Action Bar -->
+    <div class="header-card">
+      <div class="header-info">
+        <span class="eyebrow-text">Solicitud de devolución</span>
+        <div class="title-row">
+          <h1 class="main-title">R000145</h1>
+          <span class="chip-closed">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg>
+            Solicitud cerrada
+          </span>
+        </div>
+        <div class="header-sub">
+          <strong>Servicios Metropolitanos</strong> · JEEP Grand Cherokee 2020 · VIN <strong>5YJSA1E26HF123456</strong>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="btn-outline" onclick="alert('Descargando expediente digital completo en archivo ZIP...')">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          Descargar Expediente (.zip)
+        </button>
+        <button class="btn-primary" onclick="alert('Generando Acta Oficial de Cierre en PDF con sello de tiempo...')">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          Descargar Acta de Cierre (PDF)
+        </button>
+      </div>
+    </div>
+
+    <!-- Stepper (Completed Process) -->
+    <section class="stepper-card">
+      <div class="stepper-head">
+        <div>
+          <span class="eyebrow-text">Línea de tiempo de la solicitud</span>
+          <div style="font-size: 16px; font-weight: 600; color: #0E7A55;">PROCESO COMPLETADO · Cierre de la devolución</div>
+        </div>
+        <span style="font-size: 12px; color: #6E6F78;">7 de 7 etapas concluidas con éxito</span>
+      </div>
+      <div class="stepper-track">
+        <div class="stepper-inner">
+          <div class="stepper-bar"></div>
+          <div class="stepper-item">
+            <div class="step-circle"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></div>
+            <span class="step-label">Solicitud creada</span>
+            <span class="step-date">1 ago 2026</span>
+          </div>
+          <div class="stepper-item">
+            <div class="step-circle"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></div>
+            <span class="step-label">Programación</span>
+            <span class="step-date">2 ago 2026</span>
+          </div>
+          <div class="stepper-item">
+            <div class="step-circle"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></div>
+            <span class="step-label">Entrega a patio</span>
+            <span class="step-date">3 ago 2026</span>
+          </div>
+          <div class="stepper-item">
+            <div class="step-circle"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></div>
+            <span class="step-label">Documentación</span>
+            <span class="step-date">4 ago 2026</span>
+          </div>
+          <div class="stepper-item">
+            <div class="step-circle"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></div>
+            <span class="step-label">Baja de placas</span>
+            <span class="step-date">4 ago 2026</span>
+          </div>
+          <div class="stepper-item">
+            <div class="step-circle"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></div>
+            <span class="step-label">Venta o Subasta</span>
+            <span class="step-date">5 ago 2026</span>
+          </div>
+          <div class="stepper-item">
+            <div class="step-circle" style="background: #0E7A55; color: #FFFFFF;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></div>
+            <span class="step-label" style="color: #0E7A55;">Cierre</span>
+            <span class="step-date">15 ago 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Grid: Left Executive Content + Right Dedicated Governance/Docs Aside -->
+    <div class="grid-layout">
+
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+
+        <!-- Hero Card: ETAPA 8 DE 8 CERRADA (Consolidated) -->
+        <section class="closed-hero-card">
+          <div class="hero-header">
+            <div class="hero-header-left">
+              <div class="hero-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg>
+              </div>
+              <div class="hero-titles">
+                <span class="hero-eyebrow">Etapa 8 de 8 · Conclusión de Solicitud</span>
+                <h2 class="hero-title">Resumen Ejecutivo de Cierre</h2>
+              </div>
+            </div>
+            <span class="chip-closed">Cerrada formalmente</span>
+          </div>
+
+          <div class="hero-body">
+
+            <!-- KPI Strip with Key Metrics -->
+            <div class="kpi-strip">
+              <div class="kpi-item">
+                <span class="kpi-title">Recuperación Total</span>
+                <span class="kpi-value" style="color: #0E7A55;">$412,500 MXN</span>
+                <span class="kpi-sub">Monto adjudicado</span>
+              </div>
+              <div class="kpi-item">
+                <span class="kpi-title">Canal Comercial</span>
+                <span class="kpi-value">Subasta en línea</span>
+                <span class="kpi-sub" style="color: #223650;">Kavak #A-2208</span>
+              </div>
+              <div class="kpi-item">
+                <span class="kpi-title">Baja de Placas</span>
+                <span class="kpi-value">OT-55821</span>
+                <span class="kpi-sub">Cerrada en Collateral</span>
+              </div>
+              <div class="kpi-item">
+                <span class="kpi-title">Tiempo de Ciclo</span>
+                <span class="kpi-value">14 días naturales</span>
+                <span class="kpi-sub">10 días hábiles (SLA OK)</span>
+              </div>
+            </div>
+
+            <!-- 3 Clean Pillars (NO Duplication) -->
+            <div class="executive-cards">
+
+              <!-- Pillar 1: Salida Comercial -->
+              <div class="exec-card">
+                <div class="exec-card-head">
+                  <span class="exec-card-title">Disposición Comercial</span>
+                  <span class="exec-card-tag tag-green">Subasta Adjudicada</span>
+                </div>
+                <div class="data-list">
+                  <div class="data-row">
+                    <span class="data-label">Tipo de salida</span>
+                    <span class="data-val">Subasta en línea</span>
+                  </div>
+                  <div class="data-row">
+                    <span class="data-label">Casa subastadora</span>
+                    <span class="data-val">Kavak Subastas</span>
+                  </div>
+                  <div class="data-row">
+                    <span class="data-label">Referencia / Lote</span>
+                    <span class="data-val">Remate #A-2208</span>
+                  </div>
+                  <div class="data-row">
+                    <span class="data-label">Periodo de subasta</span>
+                    <span class="data-val">5 ago – 15 ago 2026</span>
+                  </div>
+                  <div class="data-row">
+                    <span class="data-label">Monto de adjudicación</span>
+                    <span class="data-val strong-price">$412,500 MXN</span>
+                  </div>
+                  <div class="data-row" style="margin-top: 4px; padding-top: 8px; border-top: 1px dashed #EEEEEF;">
+                    <span class="data-label">Soporte comercial</span>
+                    <a href="#" class="doc-inline-pill" title="Descargar comprobante de subasta">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                      Comprobante Subasta (PDF)
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pillar 2: Baja y Recepción Legal -->
+              <div class="exec-card">
+                <div class="exec-card-head">
+                  <span class="exec-card-title">Gestoría y Recepción</span>
+                  <span class="exec-card-tag tag-blue">Baja Concluida</span>
+                </div>
+                <div class="data-list">
+                  <div class="data-row">
+                    <span class="data-label">Orden de Trabajo (OT)</span>
+                    <span class="data-val" style="font-weight: 700;">OT-55821</span>
+                  </div>
+                  <div class="data-row">
+                    <span class="data-label">Estatus en Collateral</span>
+                    <span class="data-val" style="color: #0E7A55; font-weight: 600;">Cerrada</span>
+                  </div>
+                  <div class="data-row">
+                    <span class="data-label">Fecha de baja oficial</span>
+                    <span class="data-val">4 ago 2026, 11:20</span>
+                  </div>
+                  <div class="data-row">
+                    <span class="data-label">Patio de custodia</span>
+                    <span class="data-val">Patio Element Zapopan</span>
+                  </div>
+                  <div class="data-row">
+                    <span class="data-label">Llegada a patio</span>
+                    <span class="data-val">3 ago 2026 (Recolección Kavak)</span>
+                  </div>
+                  <div class="data-row" style="margin-top: 4px; padding-top: 8px; border-top: 1px dashed #EEEEEF;">
+                    <span class="data-label">Comprobante de baja</span>
+                    <a href="#" class="doc-inline-pill" title="Descargar comprobante oficial de baja">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                      OT-55821.pdf (Collateral)
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pillar 3: Identificación del Activo -->
+              <div class="exec-card">
+                <div class="exec-card-head">
+                  <span class="exec-card-title">Ficha del Activo</span>
+                  <span class="exec-card-tag tag-gray">Flota M2164</span>
+                </div>
+                <div class="data-list">
+                  <div class="data-row">
+                    <span class="data-label">Grupo económico</span>
+                    <span class="data-val">Servicios Metropolitanos</span>
+                  </div>
+                  <div class="data-row">
+                    <span class="data-label">Vehículo</span>
+                    <span class="data-val">JEEP Grand Cherokee '20</span>
+                  </div>
+                  <div class="data-row">
+                    <span class="data-label">Número de Serie (VIN)</span>
+                    <span class="data-val" style="font-family: monospace; font-size: 12px; font-weight: 600;">5YJSA1E26HF123456</span>
+                  </div>
+                  <div class="data-row">
+                    <span class="data-label">Placa registrada</span>
+                    <span class="data-val">12-AB-7C (Baja definitiva)</span>
+                  </div>
+                  <div class="data-row">
+                    <span class="data-label">Odómetro final</span>
+                    <span class="data-val">97,415 km</span>
+                  </div>
+                  <div class="data-row" style="margin-top: 4px; padding-top: 8px; border-top: 1px dashed #EEEEEF;">
+                    <span class="data-label">Motivo de devolución</span>
+                    <span class="data-val">Término de arrendamiento</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Collapsible Historical Capture Section (Audit Mode) -->
+        <section class="history-card">
+          <div class="history-toggle" onclick="toggleHistory()">
+            <div class="history-toggle-left">
+              <div class="history-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </div>
+              <div>
+                <div class="history-toggle-title">Expediente de Captura Histórica Original (7 Pasos)</div>
+                <div class="history-toggle-sub">Contactos, dirección de recolección, tenencias y reporte inicial de daños registrados en la solicitud</div>
+              </div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 8px; color: #00B4E1; font-weight: 600; font-size: 13px;">
+              <span id="historyToggleText">Ver detalle completo</span>
+              <svg id="historyChevron" class="history-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+          </div>
+
+          <div id="historyContent" class="history-content" style="display: none;">
+
+            <!-- Secc 1: Contactos y Vehículo -->
+            <div class="history-section">
+              <div class="history-sec-head">
+                <span style="width: 20px; height: 20px; border-radius: 4px; background: #EEEEEF; display: grid; place-items: center; font-size: 11px;">1</span>
+                Datos del Vehículo y Contacto Operativo
+              </div>
+              <div class="history-grid-4">
+                <div class="h-field"><span class="h-label">Marca / Modelo</span><span class="h-val">JEEP GRAND CHEROKEE 2020</span></div>
+                <div class="h-field"><span class="h-label">Versión</span><span class="h-val">3.6 LIMITED LUJO V6 AUTO</span></div>
+                <div class="h-field"><span class="h-label">Tipo de Placa</span><span class="h-val">Federal (Jalisco)</span></div>
+                <div class="h-field"><span class="h-label">Contacto Principal</span><span class="h-val">Jorge Ramírez (33 1567 2290 · admin@smetro.mx)</span></div>
+              </div>
+            </div>
+
+            <!-- Secc 2: Ubicación de Retiro -->
+            <div class="history-section">
+              <div class="history-sec-head">
+                <span style="width: 20px; height: 20px; border-radius: 4px; background: #EEEEEF; display: grid; place-items: center; font-size: 11px;">2</span>
+                Ubicación de Origen de la Unidad
+              </div>
+              <div class="history-grid-4">
+                <div class="h-field"><span class="h-label">Dirección</span><span class="h-val">Av. Chapultepec 480, Col. Americana</span></div>
+                <div class="h-field"><span class="h-label">Municipio / Estado</span><span class="h-val">Guadalajara, Jalisco · C.P. 44100</span></div>
+                <div class="h-field"><span class="h-label">Referencias</span><span class="h-val">Estacionamiento subterráneo, nivel -2</span></div>
+                <div class="h-field"><span class="h-label">Modalidad pactada</span><span class="h-val">Recolección (4 ago 2026, 8:00–10:00 am)</span></div>
+              </div>
+            </div>
+
+            <!-- Secc 3: Tenencias y Daños -->
+            <div class="history-section">
+              <div class="history-sec-head">
+                <span style="width: 20px; height: 20px; border-radius: 4px; background: #EEEEEF; display: grid; place-items: center; font-size: 11px;">3</span>
+                Tenencias y Estado Físico Inicial
+              </div>
+              <div class="history-grid-4">
+                <div class="h-field"><span class="h-label">Tenencias a cargo de</span><span class="h-val">Element Fleet Management</span></div>
+                <div class="h-field"><span class="h-label">Tipo de Daño Reportado</span><span class="h-val">Daños mecánicos</span></div>
+                <div class="h-field" style="grid-column: span 2;"><span class="h-label">Descripción del Daño</span><span class="h-val">Falla en la transmisión; la unidad enciende pero no engrana reversa.</span></div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right Aside: Dedicated Document Vault & Governance (NO Duplication) -->
+      <aside class="aside-column">
+
+        <!-- Card 1: Repositorio Documental Validado -->
+        <div class="aside-card">
+          <div class="aside-title">
+            <span>Expediente Documental</span>
+            <span style="font-size: 11px; color: #0E7A55; font-weight: 600;">7 / 7 Validados</span>
+          </div>
+          <div style="font-size: 12px; color: #6E6F78;">
+            Todos los soportes requeridos fueron aprobados antes del cierre.
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+
+            <div class="doc-item">
+              <div class="doc-info">
+                <svg class="doc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                <div class="doc-name-group">
+                  <span class="doc-name">Comprobante de Subasta</span>
+                  <span class="doc-sub">Validado por Element · 280 KB</span>
+                </div>
+              </div>
+              <a href="#" class="doc-action-btn">Descargar</a>
+            </div>
+
+            <div class="doc-item">
+              <div class="doc-info">
+                <svg class="doc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                <div class="doc-name-group">
+                  <span class="doc-name">Comprobante Baja Placas</span>
+                  <span class="doc-sub">Sincronizado Collateral · PDF</span>
+                </div>
+              </div>
+              <a href="#" class="doc-action-btn">Descargar</a>
+            </div>
+
+            <div class="doc-item">
+              <div class="doc-info">
+                <svg class="doc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                <div class="doc-name-group">
+                  <span class="doc-name">Tarjeta de Circulación</span>
+                  <span class="doc-sub">Validado · 1.1 MB</span>
+                </div>
+              </div>
+              <a href="#" class="doc-action-btn">Descargar</a>
+            </div>
+
+            <div class="doc-item">
+              <div class="doc-info">
+                <svg class="doc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                <div class="doc-name-group">
+                  <span class="doc-name">Factura del Vehículo</span>
+                  <span class="doc-sub">Validado · 320 KB</span>
+                </div>
+              </div>
+              <a href="#" class="doc-action-btn">Descargar</a>
+            </div>
+
+            <div class="doc-item">
+              <div class="doc-info">
+                <svg class="doc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                <div class="doc-name-group">
+                  <span class="doc-name">Evidencia de Entrega</span>
+                  <span class="doc-sub">Validado · 320 KB</span>
+                </div>
+              </div>
+              <a href="#" class="doc-action-btn">Descargar</a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Card 2: Gobernanza y Auditoría de Cierre -->
+        <div class="aside-card">
+          <div class="aside-title">
+            <span>Trazabilidad de Cierre</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6E6F78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          </div>
+          <div style="display: flex; flex-direction: column;">
+            <div class="audit-row">
+              <span class="audit-label">Agente responsable:</span>
+              <span class="audit-val">Beatriz Santos</span>
+            </div>
+            <div class="audit-row">
+              <span class="audit-label">Rol en el sistema:</span>
+              <span class="audit-val">Agente EOL</span>
+            </div>
+            <div class="audit-row">
+              <span class="audit-label">Fecha y hora de cierre:</span>
+              <span class="audit-val">15 ago 2026, 13:30</span>
+            </div>
+            <div class="audit-row">
+              <span class="audit-label">Folio de auditoría:</span>
+              <span class="audit-val" style="font-family: monospace;">AUD-26057-R145</span>
+            </div>
+            <div class="audit-row" style="border: none;">
+              <span class="audit-label">Estatus de edición:</span>
+              <span class="audit-val" style="color: #0E7A55;">Bloqueado (Inmutable)</span>
+            </div>
+          </div>
+
+          <div class="immutable-seal">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00B4E1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <div>
+              <strong>Expediente protegido:</strong> Esta solicitud se encuentra cerrada y archivada. No se permite la carga de nuevos archivos ni la edición de campos.
+            </div>
+          </div>
+        </div>
+
+      </aside>
+
+    </div>
+
+  </main>
+
+  <script>
+    function toggleHistory() {
+      const content = document.getElementById('historyContent');
+      const chevron = document.getElementById('historyChevron');
+      const text = document.getElementById('historyToggleText');
+      if (content.style.display === 'none') {
+        content.style.display = 'flex';
+        chevron.classList.add('open');
+        text.textContent = 'Ocultar detalle';
+      } else {
+        content.style.display = 'none';
+        chevron.classList.remove('open');
+        text.textContent = 'Ver detalle completo';
+      }
+    }
+  </script>
+</body>
+</html>
