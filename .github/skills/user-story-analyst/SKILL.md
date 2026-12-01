@@ -14,7 +14,7 @@ Usa siempre [PEP1-UserStoryTemplate.md](./assets/PEP1-UserStoryTemplate.md). Con
 
 ## Procedimiento
 
-1. Revisa primero todas las fuentes disponibles y las HU existentes pertinentes; identifica su origen, contexto y fecha cuando estén indicados. No preguntes por información que ya esté en los documentos.
+1. Revisa primero todas las fuentes disponibles (C:\Element\elementIA\docs\ELEMENT-REMARKETING-AlcanceFuncionalDetallado-V01.00@20261013-1800HRS (1).docx y C:\Element\elementIA\docs\product-backlog-consolidado-remarketing.md) y las HU existentes pertinentes; identifica su origen, contexto y fecha cuando estén indicados. No preguntes por información que ya esté en los documentos.
 2. Extrae necesidades, actores, reglas, restricciones, acuerdos, dependencias y escenarios alternativos o de excepción. Distingue explícitamente hechos confirmados, propuestas, inferencias y aspectos pendientes; una propuesta en una transcripción no es una decisión aprobada.
 3. Comprueba duplicidades, contradicciones, vacíos y cambios de alcance. Conserva los requisitos confirmados de una HU existente; no alteres silenciosamente su intención.
 4. Si falta información importante, prepara una propuesta preliminar cuando sea posible y marca los campos afectados como pendientes de validar. Formula preguntas concretas sobre las decisiones que bloquean la definición. Si la información es suficiente, continúa sin preguntas innecesarias.
