@@ -1,0 +1,1236 @@
+Date: Fri, 4 Dec 2026 00:18:15 +0000 (UTC)
+Message-ID: <425364709.1.1796343495831@5a1d40a37bcb>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_0_1113422934.1796343495819"
+
+------=_Part_0_1113422934.1796343495819
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>US008_26057_MX_Returns Module_Enviar correo con la solicitud de =
+recolecci=C3=B3n al proveedor</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>US008_26057_MX_Returns Module_Enviar correo con la solicitud de rec=
+olecci=C3=B3n al proveedor</h1>
+    <div class=3D"Section1">
+        <h1 local-id=3D"6864d4b1" style=3D"text-align: center;" id=3D"US008=
+_26057_MX_ReturnsModule_Enviarcorreoconlasolicitudderecolecci=C3=B3nalprove=
+edor-=C3=8DNDICE"><strong>=C3=8DNDICE</strong></h1>
+<p local-id=3D"09c31b3f95cf"><span class=3D"confluence-anchor-link" id=3D"U=
+S008_26057_MX_ReturnsModule_Enviarcorreoconlasolicitudderecolecci=C3=B3nalp=
+roveedor-Top"><span class=3D"confluence-anchor-link" id=3D"Top"></span></sp=
+an></p>
+<style type=3D"text/css">/*<![CDATA[*/
+div.rbtoc1796343495712 {padding: 0px;}
+div.rbtoc1796343495712 ul {list-style: disc;margin-left: 0px;}
+div.rbtoc1796343495712 li {margin-left: 0px;padding-left: 0px;}
+
+/*]]>*/</style>
+<div class=3D"toc-macro rbtoc1796343495712">
+<ul class=3D"toc-indentation">
+<li><a href=3D"#US008_26057_MX_ReturnsModule_Enviarcorreoconlasolicituddere=
+colecci=C3=B3nalproveedor-=C3=8DNDICE">=C3=8DNDICE</a></li>
+<li><a href=3D"#US008_26057_MX_ReturnsModule_Enviarcorreoconlasolicituddere=
+colecci=C3=B3nalproveedor-Registrodecambios">Registro de cambios</a></li>
+<li><a href=3D"#US008_26057_MX_ReturnsModule_Enviarcorreoconlasolicituddere=
+colecci=C3=B3nalproveedor-Historiadeusuario">Historia de usuario</a>
+<ul class=3D"toc-indentation">
+<li><a href=3D"#US008_26057_MX_ReturnsModule_Enviarcorreoconlasolicituddere=
+colecci=C3=B3nalproveedor-Descripci=C3=B3n">Descripci=C3=B3n</a></li>
+<li><a href=3D"#US008_26057_MX_ReturnsModule_Enviarcorreoconlasolicituddere=
+colecci=C3=B3nalproveedor-Rolesactivos">Roles activos</a></li>
+<li><a href=3D"#US008_26057_MX_ReturnsModule_Enviarcorreoconlasolicituddere=
+colecci=C3=B3nalproveedor-Criteriosdeaceptaci=C3=B3n">Criterios de aceptaci=
+=C3=B3n</a></li>
+<li><a href=3D"#US008_26057_MX_ReturnsModule_Enviarcorreoconlasolicituddere=
+colecci=C3=B3nalproveedor-Fueradealcance">Fuera de alcance</a></li>
+<li><a href=3D"#US008_26057_MX_ReturnsModule_Enviarcorreoconlasolicituddere=
+colecci=C3=B3nalproveedor-Reglasdenegocio">Reglas de negocio</a></li>
+<li><a href=3D"#US008_26057_MX_ReturnsModule_Enviarcorreoconlasolicituddere=
+colecci=C3=B3nalproveedor-Dise=C3=B1osdepantallas(ToBe)">Dise=C3=B1os de pa=
+ntallas (To Be)</a></li>
+<li><a href=3D"#US008_26057_MX_ReturnsModule_Enviarcorreoconlasolicituddere=
+colecci=C3=B3nalproveedor-Documentodesoluci=C3=B3nt=C3=A9cnica">Documento d=
+e soluci=C3=B3n t=C3=A9cnica</a></li>
+<li><a href=3D"#US008_26057_MX_ReturnsModule_Enviarcorreoconlasolicituddere=
+colecci=C3=B3nalproveedor-Anexos">Anexos</a></li>
+</ul></li>
+</ul>
+</div>
+<p local-id=3D"cac82aecadd6"></p>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"68=
+07325e" data-table-display-mode=3D"default" class=3D"confluenceTable">
+<colgroup>
+<col style=3D"width: 116.0px;">
+<col style=3D"width: 268.0px;">
+<col style=3D"width: 135.0px;">
+<col style=3D"width: 241.0px;">
+</colgroup>
+<tbody>
+<tr data-local-id=3D"82e6262e-2047-4e8d-91cf-08703ce72888">
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"70689d56-8b63-4d66-a=
+4ab-ef1b5672c87b" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"d59edb4da958"><strong>Proyecto</strong></p>
+</th>
+<th data-highlight-colour=3D"#ffffff" colspan=3D"3" data-local-id=3D"59adfc=
+49-148e-49d0-a89d-3446202b9707" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"a269644ec0a0">PR-26057 MX Vehicles Returns Module</p>
+</th>
+</tr>
+<tr data-local-id=3D"30806ee6-18af-48b5-a90e-ebb6d1bcb39c">
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"5a288e3f-5b3e-4f1a-9=
+018-6c9ddf8aa4b6" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"5aec2af30a2a"><strong>Autor</strong></p>
+</td>
+<td colspan=3D"3" data-local-id=3D"615d63cb-4ba0-4745-84cb-fe1e0ef7cb07" va=
+lign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"d57409a0d39f"><a class=3D"confluence-userlink user-mention" =
+data-account-id=3D"611e68babe6c4300705b6c03" href=3D"https://elementfleet.a=
+tlassian.net/wiki/people/611e68babe6c4300705b6c03?ref=3Dconfluence" target=
+=3D"_blank" data-linked-resource-id=3D"2191032743" data-linked-resource-ver=
+sion=3D"1" data-linked-resource-type=3D"userinfo" data-base-url=3D"https://=
+elementfleet.atlassian.net/wiki">GGuijarroAvila</a></p>
+</td>
+</tr>
+<tr data-local-id=3D"650932fd-813c-454d-9d91-02e137d084aa">
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"3a27229a-054b-411b-9=
+49a-81faaf9a106c" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"a99043a015dc"><strong>Versi=C3=B3n</strong></p>
+</td>
+<td data-local-id=3D"0c8d44ed-f533-43d4-ab57-554804d02ae7" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"41bbaecee9c6">1.0</p>
+</td>
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"f10ef43f-c055-4f13-9=
+1cc-eec8ade84491" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"112991f267b4"><strong>Fecha de versi=C3=B3n</strong></p>
+</td>
+<td data-local-id=3D"f17c7a6d-adba-4827-a2a1-01dc25be2856" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"55d23b64c54c"><time datetime=3D"2026-11-19" class=3D"date-pa=
+st">19 Nov 2026</time></p>
+</td>
+</tr>
+<tr data-local-id=3D"cdb6d041-5e0e-4830-b478-2fe00416ed78">
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"7bb453ba-c4de-4458-9=
+da1-a11d9b760c88" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"66b5446f5d0b"><strong>Aprobado por</strong></p>
+</td>
+<td data-local-id=3D"53328da9-7c28-4008-acd0-8be6884cac7b" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"a6f29f40fb9d"><a class=3D"confluence-userlink user-mention" =
+data-account-id=3D"712020:6cbb1b2a-236c-45ab-831c-514c2c64fac1" href=3D"htt=
+ps://elementfleet.atlassian.net/wiki/people/712020:6cbb1b2a-236c-45ab-831c-=
+514c2c64fac1?ref=3Dconfluence" target=3D"_blank" data-linked-resource-id=3D=
+"4313251894" data-linked-resource-version=3D"1" data-linked-resource-type=
+=3D"userinfo" data-base-url=3D"https://elementfleet.atlassian.net/wiki">Ant=
+on, Alfonso Etian</a></p>
+</td>
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"5f185dfb-7073-4c72-9=
+2af-505913abf496" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"713a253ae8e8"><strong>Fecha de aprobaci=C3=B3n</strong></p>
+</td>
+<td data-local-id=3D"dd2c3155-9a55-4f11-be6a-1f2162e155b1" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"ac5f88d347d1"></p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"a8c00e3b6d98"></p>
+<h1 local-id=3D"4ad5d5fb" id=3D"US008_26057_MX_ReturnsModule_Enviarcorreoco=
+nlasolicitudderecolecci=C3=B3nalproveedor-Registrodecambios"><strong>Regist=
+ro de cambios</strong></h1>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"7c=
+c908fe" data-table-display-mode=3D"default" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"2a039ed7-1943-4137-9369-cafb8ded1471">
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"a3b33f04-bdf4-42f9-9=
+9d0-6e9bacfe0858" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"f3519233a15c" style=3D"text-align: center;"><strong>Versi=C3=
+=B3n #</strong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"d15aa6ac-5c36-4075-b=
+83d-d790e0e98231" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"e5654868fb03" style=3D"text-align: center;"><strong>Motivo d=
+el cambio</strong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"4ce265cc-07a0-4c0e-a=
+6a0-d7a375e1b94a" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"93a3af11ee01" style=3D"text-align: center;"><strong>Realizad=
+o por</strong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"b42e5506-a2c7-43e3-8=
+41c-12a0326e5289" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"ee7827c720c3" style=3D"text-align: center;"><strong>Fecha de=
+l cambio</strong></p>
+</th>
+</tr>
+<tr data-local-id=3D"6a1e64e8-3027-428e-948d-e31bd9216c11">
+<td data-local-id=3D"646193ad-66ad-4ebf-a06a-a1f7c0de915b" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"f0e932ee2444">1.0</p>
+</td>
+<td data-local-id=3D"41d2982b-f3f4-4090-bdb4-594456310c2b" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"e25e721c684e">Creaci=C3=B3n del documento</p>
+</td>
+<td data-local-id=3D"b90c4843-6866-46f2-85ec-497a560e1c3b" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"9546e342e7fe"><a class=3D"confluence-userlink user-mention" =
+data-account-id=3D"611e68babe6c4300705b6c03" href=3D"https://elementfleet.a=
+tlassian.net/wiki/people/611e68babe6c4300705b6c03?ref=3Dconfluence" target=
+=3D"_blank" data-linked-resource-id=3D"2191032743" data-linked-resource-ver=
+sion=3D"1" data-linked-resource-type=3D"userinfo" data-base-url=3D"https://=
+elementfleet.atlassian.net/wiki">GGuijarroAvila</a></p>
+</td>
+<td data-local-id=3D"e7e4a3b3-85e5-4e99-95ab-6df95a83caa9" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"3640e3471249"><time datetime=3D"2026-11-19" class=3D"date-pa=
+st">19 Nov 2026</time></p>
+</td>
+</tr>
+<tr data-local-id=3D"4a295a00-c9bb-4b99-8c6d-41831e2ac2af">
+<td data-local-id=3D"8099347e-ebf5-4eb2-922b-f48740df0943" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"cd5bbe7f717e"></p>
+</td>
+<td data-local-id=3D"1565044a-1040-48ce-960a-edcd788042af" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"7e0c6d900c74"></p>
+</td>
+<td data-local-id=3D"7c22e03c-cc6d-40f6-b301-20f3acf770c1" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"30c7fde6000d"></p>
+</td>
+<td data-local-id=3D"a9e7956f-aab4-4d0e-a5b2-7060ee392316" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"0b9a8ab8680f"></p>
+</td>
+</tr>
+<tr data-local-id=3D"a7eee9a7-0bec-497d-9180-51e4e3aca226">
+<td data-local-id=3D"08f48b4c-bac4-4694-a885-59daadf45a9e" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"0a58ed6252b6"></p>
+</td>
+<td data-local-id=3D"18c29f0a-9e59-4855-9ec5-5fc5131dda70" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"67e9d8a92714"></p>
+</td>
+<td data-local-id=3D"a9b29506-7b66-4e64-83ec-7231c36a27fc" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"65fd54c61ddd"></p>
+</td>
+<td data-local-id=3D"f3ef526f-92d9-42b4-99ae-05de84246488" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"3ef424c97a83"></p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h1 local-id=3D"71171a66" id=3D"US008_26057_MX_ReturnsModule_Enviarcorreoco=
+nlasolicitudderecolecci=C3=B3nalproveedor-Historiadeusuario"><strong>Histor=
+ia de usuario</strong></h1>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"03=
+e9a776" data-table-display-mode=3D"default" class=3D"confluenceTable">
+<colgroup>
+<col style=3D"width: 130.0px;">
+<col style=3D"width: 126.0px;">
+<col style=3D"width: 126.0px;">
+<col style=3D"width: 126.0px;">
+<col style=3D"width: 126.0px;">
+<col style=3D"width: 126.0px;">
+</colgroup>
+<tbody>
+<tr data-local-id=3D"0630b86c-df27-4062-bcc5-8fbc84a255bc">
+<td data-highlight-colour=3D"#deebff" colspan=3D"2" data-local-id=3D"ed167f=
+19-bea6-4e6a-9cfb-7df7997132be" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"45d90d28ad6a"><strong>T=C3=ADtulo de la historia de usuario:=
+</strong></p>
+</td>
+<td colspan=3D"4" data-local-id=3D"272661e1-c907-470c-91da-2ad70782a371" va=
+lign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"9547873c0da0">&nbsp;US008_26057_MX_Returns Module_Enviar cor=
+reo con la solicitud de recolecci=C3=B3n al proveedor</p>
+</td>
+</tr>
+<tr data-local-id=3D"81861be9-918b-4585-b575-6e8c6cc56ee1">
+<td data-highlight-colour=3D"#deebff" colspan=3D"2" data-local-id=3D"a45b26=
+d6-f6c3-4d4f-847a-4be7299a57a2" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"56789276044f"><strong>Enlace de Jira:</strong></p>
+</td>
+<td colspan=3D"4" data-local-id=3D"08b46b96-fdb0-4006-9d2c-f6c16b7835e3" va=
+lign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"8b602090055e"><span class=3D"confluence-jim-macro jira-issue=
+" data-jira-key=3D"P2MVR-2076" data-client-id=3D"SINGLE_5f212b48-2099-3ecb-=
+aa0c-ca3b26adcfaf_6238634029_5e68e3de219fb10cf9ede145"> <a href=3D"https://=
+elementfleet.atlassian.net/browse/P2MVR-2076" class=3D"jira-issue-key"><spa=
+n class=3D"aui-icon aui-icon-wait issue-placeholder"></span>P2MVR-2076</a> =
+- <span class=3D"summary">Getting issue details...</span> <span class=3D"au=
+i-lozenge aui-lozenge-subtle aui-lozenge-default issue-placeholder">STATUS<=
+/span> </span></p>
+</td>
+</tr>
+<tr data-local-id=3D"d64c55e2-5179-4b40-89c2-766293df0532">
+<td data-highlight-colour=3D"#deebff" colspan=3D"2" data-local-id=3D"b06a1d=
+b0-bdda-474b-97b1-8c27b3da4e15" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"4011eeb7a6db"><strong>Resumen:</strong></p>
+</td>
+<td colspan=3D"4" data-local-id=3D"76e07114-a28b-4fa6-b55f-4c016689beb9" va=
+lign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"8b995f05c013">&nbsp;Env=C3=ADo autom=C3=A1tico de notificaci=
+=C3=B3n por correo electr=C3=B3nico al proveedor de recolecci=C3=B3n selecc=
+ionado al confirmarse o actualizarse la programaci=C3=B3n de recolecci=C3=
+=B3n de una unidad.</p>
+</td>
+</tr>
+<tr data-local-id=3D"ccb1ead6-5f2d-4db5-8d57-0c4a08bda707">
+<td data-highlight-colour=3D"#deebff" colspan=3D"2" data-local-id=3D"6136fd=
+47-da8a-4669-a9f8-9ae6ed2e1cce" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"4c876fb22c10"><strong>Requisitos funcionales:</strong></p>
+</td>
+<td colspan=3D"4" data-local-id=3D"56262d79-8bbe-4387-bbfd-21d0ea07d09a" va=
+lign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"8a1145906aa2">&nbsp;RF005</p>
+</td>
+</tr>
+<tr data-local-id=3D"2337463b-9e2f-4a75-9259-673207a7d42e">
+<td data-highlight-colour=3D"#e3fcef" data-local-id=3D"9dccc6eb-9f97-4e91-b=
+40e-8611868b22a9" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"4330a2c3d350"><strong>Estimaci=C3=B3n:</strong></p>
+</td>
+<td data-local-id=3D"cbc03f17-66ca-41b5-b353-67bae37e3c67" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"cb9f2d8c9432">8</p>
+</td>
+<td data-highlight-colour=3D"#fffae6" data-local-id=3D"d6fe266b-6094-4f9d-9=
+457-d1e19414c0ac" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"4cf4af73d08f"><strong>Sprint #:</strong></p>
+</td>
+<td data-local-id=3D"572a056c-882c-4b0f-acc7-6057a1ed1517" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"4ceb7b2d4389">2</p>
+</td>
+<td data-highlight-colour=3D"#eae6ff" data-local-id=3D"db3d1747-8b18-450f-a=
+3ea-56be10590595" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"406bda6e0d9f"><strong>Nivel de impacto de negocio:</strong><=
+/p>
+</td>
+<td data-local-id=3D"53527d2e-71bf-4590-908b-bcd39828f6ba" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"4bd274c3f7a1">Alto</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"c935414fdc05"></p>
+<p local-id=3D"1efd5759037f"></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"0447701c" id=3D"US008_26057_MX_ReturnsModule_Enviarcorreoco=
+nlasolicitudderecolecci=C3=B3nalproveedor-Descripci=C3=B3n"><strong>Descrip=
+ci=C3=B3n</strong></h2>
+</div>
+</div>
+<p local-id=3D"21288bd91d04"><strong>Como</strong> Agente de EOL</p>
+<p local-id=3D"fc625aeed796"><strong>Necesito</strong> que el sistema env=
+=C3=ADe autom=C3=A1ticamente un correo electr=C3=B3nico con los datos de la=
+ solicitud de recolecci=C3=B3n al proveedor asignado cuando la programaci=
+=C3=B3n de recolecci=C3=B3n sea confirmada o actualizada</p>
+<p local-id=3D"44b98d774fae"><strong>Para</strong> notificar formalmente y =
+de manera oportuna al proveedor para que coordine y ejecute la recolecci=C3=
+=B3n de la unidad hacia el patio correspondiente, asegurando la trazabilida=
+d del servicio</p>
+<p local-id=3D"585bd8135124"></p>
+<p local-id=3D"eeb4f6a96f3f"></p>
+<p local-id=3D"c785f685632c" style=3D"margin-left: 180.0px;"><a href=3D"htt=
+ps://elementfleet.atlassian.net/wiki/pages/resumedraft.action?draftId=3D623=
+8634029&amp;draftShareId=3D438d7d9f-e9ae-4ccd-aaa4-7f7a7a4195bb" rel=3D"nof=
+ollow">=E2=86=91 Back to the top</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"6eaf460f" id=3D"US008_26057_MX_ReturnsModule_Enviarcorreoco=
+nlasolicitudderecolecci=C3=B3nalproveedor-Rolesactivos"><strong>Roles activ=
+os</strong></h2>
+</div>
+</div>
+<p local-id=3D"c7a4f73e4c4c">Agente de EOL</p>
+<p local-id=3D"db084be6c8c9">Proveedor de Recolecci=C3=B3n</p>
+<p local-id=3D"abb0393448d7"></p>
+<p local-id=3D"5510a9b7631d"></p>
+<p local-id=3D"6360cfd75dae" style=3D"margin-left: 180.0px;"><a href=3D"htt=
+ps://elementfleet.atlassian.net/wiki/pages/resumedraft.action?draftId=3D623=
+8634029&amp;draftShareId=3D438d7d9f-e9ae-4ccd-aaa4-7f7a7a4195bb" rel=3D"nof=
+ollow">=E2=86=91 Back to the top</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"526add69" id=3D"US008_26057_MX_ReturnsModule_Enviarcorreoco=
+nlasolicitudderecolecci=C3=B3nalproveedor-Criteriosdeaceptaci=C3=B3n"><stro=
+ng>Criterios de aceptaci=C3=B3n</strong></h2>
+</div>
+</div>
+<p local-id=3D"d2ffb7582567"></p>
+<p local-id=3D"33de8f4b03d3"><strong>CA01</strong>_US008_26057_MX_Returns M=
+odule_<strong>Env=C3=ADo de correo mediante el servicio institucional al co=
+nfirmar la programaci=C3=B3n de recolecci=C3=B3n</strong></p>
+<p local-id=3D"364ad156ab49"><strong>Dado que</strong> el Agente de EOL se =
+encuentra en el detalle de una solicitud activa con tipo de ingreso "Recole=
+cci=C3=B3n" en la Etapa 2 ("Programaci=C3=B3n")
+<br>
+<strong>Y</strong> ha seleccionado o confirmado un proveedor de recolecci=
+=C3=B3n v=C3=A1lido, un patio destino, una fecha y una ventana de horario
+<br>
+<strong>Cuando</strong> el Agente de EOL selecciona la opci=C3=B3n =E2=80=
+=9CProgramar recolecci=C3=B3n=E2=80=9D
+<br>
+<strong>Entonces</strong> el sistema persiste en base de datos la programac=
+i=C3=B3n de la recolecci=C3=B3n de la unidad [RN01]
+<br>
+<strong>Y</strong> genera de manera inmediata la petici=C3=B3n estructurada=
+ de notificaci=C3=B3n y solicita de forma s=C3=ADncrona su env=C3=ADo al se=
+rvicio de correos electr=C3=B3nicos institucional de Element utilizando el =
+buz=C3=B3n registrado del proveedor <strong>[RN02]</strong>
+<br>
+<strong>Y</strong> ante la respuesta exitosa del servicio de correos, el si=
+stema muestra en pantalla el mensaje de confirmaci=C3=B3n: "=E2=9C=93 Recol=
+ecci=C3=B3n programada correctamente"</p>
+<p local-id=3D"6e5a55787e65">&nbsp;</p>
+<p local-id=3D"0dcacc445105"><strong>CA02</strong>_US008_26057_MX_Returns M=
+odule_<strong>Estructura y datos requeridos en el contenido del correo elec=
+tr=C3=B3nico</strong></p>
+<p local-id=3D"2f44f0164427"><strong>Dado</strong> que&nbsp;se dispara el p=
+roceso de armado y env=C3=ADo del correo de recolecci=C3=B3n&nbsp;</p>
+<p local-id=3D"54e6f8c804a9">Y el proveedor de recolecci=C3=B3n tiene regis=
+trada su direcci=C3=B3n de correo electr=C3=B3nico</p>
+<p local-id=3D"8926c04a9417"><strong>Cuando</strong>&nbsp;el sistema proces=
+a los datos de la solicitud, obtiene el correo electr=C3=B3nico del Agente =
+de EOL que registr=C3=B3 la solicitud y del cat=C3=A1logo&nbsp;de proveedor=
+es (para obtener su correo electr=C3=B3nico) y patios <strong>[RN02] [RN07]=
+</strong></p>
+<p local-id=3D"e61997fe8a55"><strong>Entonces</strong>&nbsp;genera un corre=
+o electr=C3=B3nico estructurado con las siguientes secciones e informaci=C3=
+=B3n <strong>[RN04] [RNF01]</strong>:</p>
+<ol start=3D"1" local-id=3D"a78be1160f26">
+<li local-id=3D"f004d7f113d3">
+<p local-id=3D"d172c528ea5b">Asunto (Subject):&nbsp;[Remarketing Element] S=
+olicitud de Recolecci=C3=B3n - Folio: {ID_Solicitud} - VIN: {VIN}</p>
+</li>
+</ol>
+<ol start=3D"2" local-id=3D"59435bae97d2">
+<li local-id=3D"75aaae71a08a">
+<p local-id=3D"7977f8031199">Encabezado:&nbsp;Identificador institucional d=
+e Element Fleet Management y menci=C3=B3n clara del tipo de servicio: "Soli=
+citud de Recolecci=C3=B3n de Unidad".</p>
+</li>
+</ol>
+<ol start=3D"3" local-id=3D"4c3b43c026f9">
+<li local-id=3D"b304c9b9c647">
+<p local-id=3D"0b367ea4ab9b">Datos de la Solicitud y Cliente:</p>
+</li>
+</ol>
+<p local-id=3D"d8b0fd0cee09">o&nbsp;&nbsp;&nbsp; Folio de la Solicitud (ej.=
+ R000000150).</p>
+<p local-id=3D"876643d355b1">o&nbsp;&nbsp;&nbsp; Grupo econ=C3=B3mico del c=
+liente.</p>
+<p local-id=3D"882e002fc1e7">o&nbsp;&nbsp;&nbsp; ID de Flota</p>
+<ol start=3D"4" local-id=3D"25fd044f46d6">
+<li local-id=3D"8a9cf3125751">
+<p local-id=3D"a7da024f1697">Datos de Identificaci=C3=B3n del Veh=C3=ADculo=
+:</p>
+</li>
+</ol>
+<p local-id=3D"74334803154b">o&nbsp;&nbsp;&nbsp; VIN (17 caracteres).</p>
+<p local-id=3D"ff43ccc2fc90">o&nbsp;&nbsp;&nbsp; Marca, Submarca/Modelo, A=
+=C3=B1o y versi=C3=B3n.</p>
+<p local-id=3D"d3880ce380fe">o&nbsp;&nbsp;&nbsp; Placas y Tipo de Placa (Es=
+tatal / Federal).</p>
+<p local-id=3D"91982d1778cb">o&nbsp;&nbsp;&nbsp; Kilometraje / Od=C3=B3metr=
+o registrado.</p>
+<p local-id=3D"55c904d03ee6">o&nbsp;&nbsp;&nbsp; Da=C3=B1os declarados / Ob=
+servaciones f=C3=ADsicas de la unidad.</p>
+<ol start=3D"5" local-id=3D"ed5e99e42317">
+<li local-id=3D"603ab1df56c6">
+<p local-id=3D"da7fae8cfc0d">Datos de la Cita de Recolecci=C3=B3n (Ubicaci=
+=C3=B3n Origen):</p>
+</li>
+</ol>
+<p local-id=3D"ff93e1dd8a48">o&nbsp;&nbsp;&nbsp; Fecha programada de recole=
+cci=C3=B3n (formato DD/MM/AAAA).</p>
+<p local-id=3D"4dd9f723dd67">o&nbsp;&nbsp;&nbsp; Horario / Ventana de atenc=
+i=C3=B3n programada (ej. 8:00 a 10:00 am).</p>
+<p local-id=3D"18e66afef591">o&nbsp;&nbsp;&nbsp; Direcci=C3=B3n completa de=
+ recolecci=C3=B3n: Calle, N=C3=BAmero exterior/interior, Colonia, C=C3=B3di=
+go Postal, Municipio/Alcald=C3=ADa y Estado.</p>
+<p local-id=3D"6214f8bcc63f">o&nbsp;&nbsp;&nbsp; Datos de contacto en sitio=
+: Nombre del contacto principal de entrega, Tel=C3=A9fono y Correo electr=
+=C3=B3nico.</p>
+<ol start=3D"6" local-id=3D"482101c19aee">
+<li local-id=3D"1bc516e294e3">
+<p local-id=3D"e22c6c3b1dce">Datos del Patio Destino (Ubicaci=C3=B3n Entreg=
+a):</p>
+</li>
+</ol>
+<p local-id=3D"53d120e6dd6e">o&nbsp;&nbsp;&nbsp; Nombre oficial del Patio E=
+lement (ej. Patio Element Apodaca).</p>
+<p local-id=3D"c157de8d4932">o&nbsp;&nbsp;&nbsp; Direcci=C3=B3n completa de=
+l patio destino.</p>
+<p local-id=3D"c279172f2c4a">o&nbsp;&nbsp;&nbsp; Nombre del responsable de =
+recepci=C3=B3n en patio y tel=C3=A9fono de contacto.</p>
+<p local-id=3D"527d2820c014">o&nbsp;&nbsp;&nbsp; Ventana de operaci=C3=B3n =
+del patio.</p>
+<ol start=3D"7" local-id=3D"aa4769edbf35">
+<li local-id=3D"5543224282f8">
+<p local-id=3D"15cc16d18bc7">Instrucciones Operativas:&nbsp;Texto con recor=
+datorio de los requisitos para la entrega de la unidad e inventario al ingr=
+esar a patio.</p>
+</li>
+</ol>
+<p local-id=3D"9002e97f0d0f">&nbsp;</p>
+<p local-id=3D"597a633ddd14"><strong>CA03</strong>_US008_26057_MX_Returns M=
+odule_<strong>Exclusi=C3=B3n de env=C3=ADo para solicitudes con tipo de ing=
+reso "Entrega directa"</strong></p>
+<p local-id=3D"187004194da6"><strong>Dado</strong> que&nbsp;la solicitud en=
+ proceso tiene configurado el tipo de ingreso como "Entrega directa"&nbsp;<=
+/p>
+<p local-id=3D"a6114b2a320d"><strong>Cuando</strong>&nbsp;el usuario confir=
+ma la asignaci=C3=B3n del patio y fecha de llegada en la Etapa de Programac=
+i=C3=B3n&nbsp;</p>
+<p local-id=3D"780d0aba7ebd">Y el sistema actualiza el estatus de la solici=
+tud a "Entrega a patio", persiste la programaci=C3=B3n de la entrega en pat=
+io de la unidad y muestra el mensaje "=E2=9C=93 Entrega programada correcta=
+mente" (como se describe en la historia de usuario US006)</p>
+<p local-id=3D"4ef1c667c04f"><strong>Entonces</strong>&nbsp;</p>
+<p local-id=3D"0bd0f2a58e8b">No genera ni env=C3=ADa correo alguno a provee=
+dores y/o patio con la programaci=C3=B3n de la entrega <strong>[RN01]</stro=
+ng></p>
+<p local-id=3D"9dcbc854ace5">&nbsp;</p>
+<p local-id=3D"c7879062df87"><strong>CA04</strong>_US008_26057_MX_Returns M=
+odule_<strong>Manejo de falla s=C3=ADncrona en el servicio de correo instit=
+ucional</strong>
+<br>
+<strong>Dado que</strong> el Agente de EOL confirma la programaci=C3=B3n de=
+ recolecci=C3=B3n
+<br>
+<strong>Y</strong> el sistema ya persisti=C3=B3 la programaci=C3=B3n en bas=
+e de datos
+<br>
+<strong>Cuando</strong> el servicio de correos institucional de Element res=
+ponde con error, indisponibilidad o agota el tiempo de espera (timeout)
+<br>
+<strong>Entonces</strong> el sistema no revierte la programaci=C3=B3n guard=
+ada <strong>[RN03]</strong>
+<br>
+<strong>Y</strong> muestra en pantalla el mensaje de advertencia:
+<br>
+"Recolecci=C3=B3n programada correctamente. Advertencia: No fue posible env=
+iar la notificaci=C3=B3n por correo al proveedor. Se ha registrado el incid=
+ente para seguimiento operativo."
+<br>
+<strong>Y</strong> registra en la bit=C3=A1cora de la solicitud el estatus =
+"Error de env=C3=ADo" con el c=C3=B3digo de error y detalle retornado por e=
+l servicio de correos.</p>
+<p local-id=3D"bbbe67582967">&nbsp;</p>
+<p local-id=3D"a4271b08c79b">&nbsp;</p>
+<p local-id=3D"32424550580f"><strong>CA05</strong>_US008_26057_MX_Returns M=
+odule_<strong>Registro de auditor=C3=ADa y trazabilidad del env=C3=ADo en b=
+it=C3=A1cora</strong></p>
+<p local-id=3D"be73f5f6c18f"><strong>Dado</strong> que&nbsp;se ejecuta el i=
+ntento de env=C3=ADo de correo (sea exitoso o fallido)&nbsp;</p>
+<p local-id=3D"a8cf088ab17b"><strong>Cuando</strong>&nbsp;finaliza la invoc=
+aci=C3=B3n al servicio de notificaciones&nbsp;</p>
+<p local-id=3D"e3677b5e8db3"><strong>Entonces</strong>&nbsp;el sistema inse=
+rta un registro de auditor=C3=ADa en la bit=C3=A1cora de la solicitud con l=
+os siguientes campos <strong>[RN05]</strong>:</p>
+<p local-id=3D"1f33c5319b7a">=C2=B7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp; ID de Solicitud.</p>
+<p local-id=3D"de20785d69a0">=C2=B7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp; Tipo de evento: "Notificaci=C3=B3n de recolecci=C3=B3n a proveedor=
+".</p>
+<p local-id=3D"8c6fddc826c0">=C2=B7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp; Destinatario principal (To): Direcci=C3=B3n de correo a la que se =
+intent=C3=B3 enviar.</p>
+<p local-id=3D"d3c3fa73b0ea">=C2=B7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp; Fecha y hora exacta de la transacci=C3=B3n (timestamp del servidor=
+).</p>
+<p local-id=3D"f98d1d922a8c">=C2=B7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp; Usuario responsable que confirm=C3=B3 la programaci=C3=B3n.</p>
+<p local-id=3D"5966a904d13f">=C2=B7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp; Estatus del resultado: "Enviado exitosamente" o "Error de env=C3=
+=ADo".</p>
+<p local-id=3D"c867c1b8e4f1">=C2=B7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp; C=C3=B3digo de respuesta o ID de seguimiento del servicio de notif=
+icaciones (o mensaje de excepci=C3=B3n en caso de error).</p>
+<p local-id=3D"aed86e773eec">&nbsp;</p>
+<p local-id=3D"fab2b7e94c0b"><strong>CA06</strong>_US008_26057_MX_Returns M=
+odule_<strong>Validaci=C3=B3n de proveedor sin direcci=C3=B3n de correo reg=
+istrada</strong></p>
+<p local-id=3D"c7abde6a5f87"><strong>Dado</strong> que&nbsp;el Agente de EO=
+L confirma la programaci=C3=B3n seleccionando un proveedor</p>
+<p local-id=3D"ee849cdeef5f">Y el proveedor no cuenta con un correo electr=
+=C3=B3nico de contacto registrado, o si cuenta con =C3=A9l, este tiene un f=
+ormato inv=C3=A1lido</p>
+<p local-id=3D"872c7ae047fc"><strong>Cuando</strong>&nbsp;el sistema consul=
+ta el cat=C3=A1logo de proveedores y detecta que el proveedor no tiene una =
+direcci=C3=B3n de correo electr=C3=B3nico registrada o el formato de correo=
+ es inv=C3=A1lido&nbsp;</p>
+<p local-id=3D"9e8f49ba992e"><strong>Entonces</strong>&nbsp;el sistema no e=
+jecuta la llamada al servicio de env=C3=ADo&nbsp;de correos</p>
+<p local-id=3D"2a87517a511a">Y&nbsp;registra en la bit=C3=A1cora de la soli=
+citud: Estatus "Error de env=C3=ADo - Proveedor sin correo electr=C3=B3nico=
+ registrado"&nbsp;</p>
+<p local-id=3D"6ed806e67f80">Y&nbsp;presenta en pantalla un mensaje de adve=
+rtencia indicando que la programaci=C3=B3n qued=C3=B3 guardada pero el prov=
+eedor carece de correo configurado en el cat=C3=A1logo para que se busque o=
+tro medio para informar al proveedor sobre la programaci=C3=B3n de la recol=
+ecci=C3=B3n</p>
+<p local-id=3D"9d85e8163464">&nbsp;</p>
+<p local-id=3D"d0380de48143"><strong>CA07</strong>_US008_26057_MX_Returns M=
+odule_<strong>Reenv=C3=ADo de correo ante reprogramaci=C3=B3n de la recolec=
+ci=C3=B3n</strong></p>
+<p local-id=3D"270d6cb54025"><strong>Dado</strong> que&nbsp;una solicitud y=
+a contaba con recolecci=C3=B3n programada previamente y correo enviado&nbsp=
+;</p>
+<p local-id=3D"64fba243869a"><strong>Cuando</strong>&nbsp;el Agente de EOL =
+edita y confirma una nueva fecha, horario, proveedor o patio destino antes =
+de que se registre la llegada de la unidad&nbsp;a patio</p>
+<p local-id=3D"e78c5c3782ce"><strong>Entonces</strong>&nbsp;el sistema actu=
+aliza la programaci=C3=B3n de la recolecci=C3=B3n como se indica en la hist=
+oria de usuario US007_1</p>
+<p local-id=3D"c6e5259a317f">Y&nbsp;env=C3=ADa un nuevo correo electr=C3=B3=
+nico al proveedor de recolecci=C3=B3n vigente con el asunto actualizado:&nb=
+sp;[Remarketing Element] REPROGRAMACI=C3=93N: Solicitud de Recolecci=C3=B3n=
+ - Folio: {ID_Solicitud} - VIN: {VIN}&nbsp;Y&nbsp;en el cuerpo del correo r=
+esalta los datos modificados (ej. Nueva Fecha/Horario o Nuevo Patio Destino=
+)&nbsp;Y&nbsp;registra el nuevo evento de env=C3=ADo en la bit=C3=A1cora de=
+ la solicitud.</p>
+<p local-id=3D"7822fa77d87f"></p>
+<p local-id=3D"4111488e7437"></p>
+<p local-id=3D"2af232ca0cee"></p>
+<p local-id=3D"c93469aabe60"></p>
+<p local-id=3D"64b234e03813" style=3D"margin-left: 180.0px;"><a href=3D"htt=
+ps://elementfleet.atlassian.net/wiki/pages/resumedraft.action?draftId=3D623=
+8634029&amp;draftShareId=3D438d7d9f-e9ae-4ccd-aaa4-7f7a7a4195bb" rel=3D"nof=
+ollow">=E2=86=91 Back to the top</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"7b811dcb" id=3D"US008_26057_MX_ReturnsModule_Enviarcorreoco=
+nlasolicitudderecolecci=C3=B3nalproveedor-Fueradealcance"><strong>Fuera de =
+alcance</strong></h2>
+</div>
+</div>
+<p local-id=3D"c97f98130699">Creaci=C3=B3n, edici=C3=B3n o mantenimiento de=
+l cat=C3=A1logo maestro de proveedores, patios o sus cuentas de correo (est=
+a administraci=C3=B3n corresponde a los m=C3=B3dulos de Cat=C3=A1logos / Su=
+pplier Portal).</p>
+<p local-id=3D"f5e50a5c44a1">Modificaci=C3=B3n de la l=C3=B3gica de asignac=
+i=C3=B3n de proveedores y patios (cubierta en US007 y US007_1).</p>
+<p local-id=3D"40aa01d58d27">Confirmaci=C3=B3n de recepci=C3=B3n o acuse de=
+ recibo del correo electr=C3=B3nico por parte del proveedor mediante enlace=
+ web o API externa.</p>
+<p local-id=3D"48a0806a3638">Registro de llegada de la unidad a patio (cubi=
+erta en su correspondiente historia de usuario).</p>
+<p local-id=3D"92cfc1063d55">Notificaciones dirigidas al cliente final por =
+concepto del registro de la solicitud de devoluci=C3=B3n (incluido en backl=
+og para atenci=C3=B3n en una siguiente etapa).</p>
+<p local-id=3D"d9578cf6af03">Modificaci=C3=B3n directa de la infraestructur=
+a de mensajer=C3=ADa o servidores SMTP corporativos de Element.</p>
+<p local-id=3D"fec8658a6718">Reintento manual de env=C3=ADo de correo (incl=
+uido en backlog para atenci=C3=B3n en una siguiente etapa).</p>
+<p local-id=3D"1f548ac234bc"></p>
+<p local-id=3D"e176761ef9b3"></p>
+<p local-id=3D"01f3ebd3f062"></p>
+<p local-id=3D"31e57887bfbf"></p>
+<p local-id=3D"a0e808c0557c"><a href=3D"https://elementfleet.atlassian.net/=
+wiki/pages/resumedraft.action?draftId=3D6238634029&amp;draftShareId=3D438d7=
+d9f-e9ae-4ccd-aaa4-7f7a7a4195bb" rel=3D"nofollow">=E2=86=91 Back to the top=
+</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"2f6209ab" id=3D"US008_26057_MX_ReturnsModule_Enviarcorreoco=
+nlasolicitudderecolecci=C3=B3nalproveedor-Reglasdenegocio"><strong>Reglas d=
+e negocio</strong></h2>
+</div>
+</div>
+<p local-id=3D"742f2e7bf2fa"></p>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"51=
+ac992b" data-table-display-mode=3D"default" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"dc3de8f6-78e5-444b-964e-5233ef924e25">
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"25d9abf3-a9bf-456b-b=
+cf8-9fe635ad3d5e" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"3301979288b8"><strong>Regla de negocio #</strong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"16670ea5-0a79-4479-9=
+518-bf3fbb7ff2fc" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"7d77a9715827"><strong>Nombre de la regla</strong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"485913dd-02d7-4412-a=
+f4e-dfc066106abd" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"4167ef4c1caf"><strong>Descripci=C3=B3n</strong></p>
+</th>
+</tr>
+<tr data-local-id=3D"64bd00fa-6997-42a8-b7df-8889c5b5fd96">
+<td data-local-id=3D"eff0f419-9401-4d85-b24a-15210c2173e3" class=3D"conflue=
+nceTd">
+<p local-id=3D"296b5d90c7e0">RN01</p>
+</td>
+<td data-local-id=3D"dfb8265a-eafa-4716-a0fa-352832c9de74" class=3D"conflue=
+nceTd">
+<p local-id=3D"74f144fa28f5">Disparador exclusivo por confirmaci=C3=B3n de =
+recolecci=C3=B3n</p>
+</td>
+<td data-local-id=3D"554ec020-5358-4aaf-aa4f-387b368f3628" class=3D"conflue=
+nceTd">
+<p local-id=3D"cfc1d47be3ec">El correo electr=C3=B3nico debe generarse y en=
+viarse autom=C3=A1ticamente =C3=BAnicamente para solicitudes con Tipo de in=
+greso =E2=80=9CRecolecci=C3=B3n=E2=80=9D, esto cuando el Agente de EOL conf=
+irma la programaci=C3=B3n de la recolecci=C3=B3n de la unidad asignando al =
+Proveedor, Patio, Fecha y Ventana horaria en la Etapa 2 ("Programaci=C3=B3n=
+"), o cuando se confirma una reprogramaci=C3=B3n formal en la etapa 3 (=E2=
+=80=9CEntrega a patio=E2=80=9D).</p>
+</td>
+</tr>
+<tr data-local-id=3D"cf9eb9ea-1930-4694-9384-94a0c861f489">
+<td data-local-id=3D"80448c7e-bef2-4c00-a004-9278814e8d40" class=3D"conflue=
+nceTd">
+<p local-id=3D"dbf7310faf17">RN02</p>
+</td>
+<td data-local-id=3D"1643affd-b29a-488c-ab70-65be544733ef" class=3D"conflue=
+nceTd">
+<p local-id=3D"7d2115d7acd3">Direcci=C3=B3n de correo v=C3=A1lida desde cat=
+=C3=A1logo maestro</p>
+</td>
+<td data-local-id=3D"38d6e843-100b-4845-98d2-756d2f2332cd" class=3D"conflue=
+nceTd">
+<p local-id=3D"ed8a006a15f7">La direcci=C3=B3n electr=C3=B3nica destinatari=
+a debe ser le=C3=ADda directamente del registro activo del proveedor selecc=
+ionado en el cat=C3=A1logo de proveedores (Supplier Portal / Cat=C3=A1logo =
+Element). En caso de que el proveedor tuviera registradas m=C3=A1s de una d=
+irecci=C3=B3n, tomar la primera que se obtenga en la consulta.</p>
+</td>
+</tr>
+<tr data-local-id=3D"dc72145ff792">
+<td data-local-id=3D"aa1a749d-876a-46b8-bfaa-ca36e79ee9c4" class=3D"conflue=
+nceTd">
+<p local-id=3D"a363e33ce3ab">RN03</p>
+</td>
+<td data-local-id=3D"5b52cb3c-f846-4103-b797-979f1e0d3853" class=3D"conflue=
+nceTd">
+<p local-id=3D"1f63a376d455">No bloqueo de la operaci=C3=B3n por fallo de n=
+otificaci=C3=B3n</p>
+</td>
+<td data-local-id=3D"54ae0b3f-beaf-46f5-bd2d-754cd80720b8" class=3D"conflue=
+nceTd">
+<p local-id=3D"0664158c9623">Una falla en el servicio de correo electr=C3=
+=B3nico o en el buz=C3=B3n del proveedor que obstaculice el env=C3=ADo de l=
+a solicitud no debe bloquear la confirmaci=C3=B3n y registro de la programa=
+ci=C3=B3n de la recolecci=C3=B3n de la unidad, ni su avance de estatus oper=
+ativo.</p>
+</td>
+</tr>
+<tr data-local-id=3D"e865a31cc0f1">
+<td data-local-id=3D"7dc23a28-5f50-45a0-bb9e-92b91f05a57b" class=3D"conflue=
+nceTd">
+<p local-id=3D"991d33376df8">RN04</p>
+</td>
+<td data-local-id=3D"2f4d5c2a-a9d6-4a2f-bd06-38e24c776eb2" class=3D"conflue=
+nceTd">
+<p local-id=3D"d841a6783e03">Integridad de datos m=C3=ADnimos en la notific=
+aci=C3=B3n</p>
+</td>
+<td data-local-id=3D"653ce9d3-c1c9-4e80-8876-889f71285cec" class=3D"conflue=
+nceTd">
+<p local-id=3D"c9a3631717a6">Para considerarse una solicitud de recolecci=
+=C3=B3n v=C3=A1lida ante el proveedor, el correo debe contener de forma man=
+datoria: Folio de solicitud, VIN de 17 posiciones, N=C3=BAmero econ=C3=B3mi=
+co o de unidad, Cliente, Patio de destino con direcci=C3=B3n y contacto, Fe=
+cha programada, Ventana horaria, Direcci=C3=B3n completa de retiro y Datos =
+de contacto de entrega en origen.</p>
+</td>
+</tr>
+<tr data-local-id=3D"3167e1b1cb21">
+<td data-local-id=3D"644c78d5-0a88-4965-8e31-cd30cf5b21d4" class=3D"conflue=
+nceTd">
+<p local-id=3D"7a9a13372acc">RN05</p>
+</td>
+<td data-local-id=3D"adc9ae25-73cd-40d9-8f2a-743a82deb13a" class=3D"conflue=
+nceTd">
+<p local-id=3D"c0a08501b168">Trazabilidad y auditor=C3=ADa obligatoria en b=
+it=C3=A1cora</p>
+</td>
+<td data-local-id=3D"2b87a94b-193e-4572-9f6b-df76d743dd6b" class=3D"conflue=
+nceTd">
+<p local-id=3D"8205658f7f84">Todo intento de env=C3=ADo de correo (exitoso,=
+ fallido o cancelado por datos incompletos) debe quedar registrado en la bi=
+t=C3=A1cora de la solicitud, especificando usuario ejecutor, marca de tiemp=
+o (timestamp), destinatario y c=C3=B3digo o descripci=C3=B3n de respuesta.<=
+/p>
+</td>
+</tr>
+<tr data-local-id=3D"125a2eb3c8c4">
+<td data-local-id=3D"a3ce32c8-8aad-4d87-8bba-c3924621984d" class=3D"conflue=
+nceTd">
+<p local-id=3D"90e795514225">RN06</p>
+</td>
+<td data-local-id=3D"ed867893-5348-45fe-9539-5ab58a4ef1ab" class=3D"conflue=
+nceTd">
+<p local-id=3D"1db1b83fe199">Notificaci=C3=B3n diferenciada por reprogramac=
+i=C3=B3n</p>
+</td>
+<td data-local-id=3D"1d5cfabc-45fb-4cc7-a199-baec50271082" class=3D"conflue=
+nceTd">
+<p local-id=3D"3d2821096143">Cuando una solicitud con correo previamente en=
+viado sufra un cambio en fecha, ventana horaria, patio o proveedor, el corr=
+eo subsecuente debe identificarse expl=C3=ADcitamente en el asunto y cuerpo=
+ como "REPROGRAMACI=C3=93N / ACTUALIZACI=C3=93N", evitando confusiones de c=
+itas duplicadas con el transportista.</p>
+</td>
+</tr>
+<tr data-local-id=3D"a9b88980d52f">
+<td data-local-id=3D"d0815105-6810-47f7-bdd1-fa1bdf3e7c39" class=3D"conflue=
+nceTd">
+<p local-id=3D"883a894bcb8d">RN07</p>
+</td>
+<td data-local-id=3D"14d4542d-7ec3-4994-a0c6-e140c651bc79" class=3D"conflue=
+nceTd">
+<p local-id=3D"f07ae4857013">Destinatarios en copia (CC) operativos</p>
+</td>
+<td data-local-id=3D"f1cafe61-6a2a-4b62-966b-7521406be974" class=3D"conflue=
+nceTd">
+<p local-id=3D"083e8498a691">Opcionalmente, y sujeto a configuraci=C3=B3n p=
+or par=C3=A1metro de sistema, se podr=C3=A1 incluir en copia (CC) a la dire=
+cci=C3=B3n de correo del Agente de EOL responsable de la solicitud de devol=
+uci=C3=B3n.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"cfea4a0c69d0"></p>
+<p local-id=3D"f2befd7ce4ca"></p>
+<p local-id=3D"021fecac362b"></p>
+<p local-id=3D"715dfa298dd3"><a href=3D"https://elementfleet.atlassian.net/=
+wiki/pages/resumedraft.action?draftId=3D6238634029&amp;draftShareId=3D438d7=
+d9f-e9ae-4ccd-aaa4-7f7a7a4195bb" rel=3D"nofollow">=E2=86=91 Back to the top=
+</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"611c993e" id=3D"US008_26057_MX_ReturnsModule_Enviarcorreoco=
+nlasolicitudderecolecci=C3=B3nalproveedor-Dise=C3=B1osdepantallas(ToBe)"><s=
+trong>Dise=C3=B1os de pantallas (To Be)</strong></h2>
+</div>
+</div>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"52=
+2762fc" data-table-display-mode=3D"default" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"a1bbf5a7-6f71-4072-b1ec-9a63afb9fed1">
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"5d03ff77-5606-47a5-a=
+58d-07b060647aea" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"f2f1a1ece382"><strong>Elemento de pantalla: </strong></p>
+</td>
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"689df07d-c949-4e06-9=
+468-a6d4deecd82f" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"4598a3804bd5"><strong>Pantalla </strong></p>
+</td>
+</tr>
+<tr data-local-id=3D"0103a3c6-8047-420a-b2c7-809b816ccd71">
+<td data-local-id=3D"2fe1057a-84f3-4559-b52b-6dfc50ce9c67" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"2d243f0f4933">Mockup de pantalla principal&nbsp;</p>
+</td>
+<td data-local-id=3D"e140dc91-f2de-4ef3-b7b2-3ac40054a325" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"1bfa3a44a7d6">Dise=C3=B1o visual o wireframe que representa =
+el dise=C3=B1o y la funcionalidad de la pantalla principal.&nbsp;</p>
+<p local-id=3D"28bdef8c263a">&nbsp;&nbsp;N/A</p>
+</td>
+</tr>
+<tr data-local-id=3D"8563e1f7-4d86-438d-8992-ef01309e602b">
+<td data-local-id=3D"446ed625-d39f-4e0d-b71f-d97988f4f3ea" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"92ee28969083">Mockup de vista de detalle&nbsp;</p>
+</td>
+<td data-local-id=3D"09ca9235-d0be-489a-9c09-af89a9730d76" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"0e241f23f771">Dise=C3=B1o visual que muestra la vista de inf=
+ormaci=C3=B3n detallada de un registro, elemento o transacci=C3=B3n selecci=
+onada.&nbsp;</p>
+<p local-id=3D"b78055fce2c7">&nbsp;N/A</p>
+</td>
+</tr>
+<tr data-local-id=3D"3a94cbe4-5448-4c45-b0e3-13da3414ebb0">
+<td data-local-id=3D"03abf9ca-b06d-46e2-a540-d8271a504559" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"775460904195">Mockup(s) modal(es)&nbsp;</p>
+</td>
+<td data-local-id=3D"12f2e690-db52-4728-b775-bec015187425" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"10fdaae68f10">Representaci=C3=B3n visual de ventanas emergen=
+tes, di=C3=A1logos o pantallas modales usadas para acciones espec=C3=ADfica=
+s del usuario o notificaciones.&nbsp;</p>
+<p local-id=3D"415cff33cb27">&nbsp;N/A</p>
+</td>
+</tr>
+<tr data-local-id=3D"96a5ec9d-1b16-4bf1-ba7f-88757075031e">
+<td data-local-id=3D"7a0b0e21-ad37-452a-ad6d-421e4db42353" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"87eab350d616">Mockup de exportaci=C3=B3n&nbsp;</p>
+</td>
+<td data-local-id=3D"64f9dcde-883c-4014-85a9-4979e2c2696c" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"8edc242e7ace">Dise=C3=B1o de muestra o vista previa de la sa=
+lida exportada (p. ej., Excel, CSV, PDF o reporte).&nbsp;</p>
+<p local-id=3D"376368310075">&nbsp;N/A</p>
+</td>
+</tr>
+<tr data-local-id=3D"38f5d9f6-5643-4d32-aa20-d38f238c9108">
+<td data-local-id=3D"69bb204a-4d01-4810-a24b-82a1ff0a1ffb" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"7ef8adfa77a4">Mockup de estado vac=C3=ADo&nbsp;</p>
+</td>
+<td data-local-id=3D"1d2b3565-0195-4fa4-ba7f-534fd15b340c" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"5dacfc4d86b8">Representaci=C3=B3n visual de la pantalla cuan=
+do no hay datos, registros o resultados disponibles.&nbsp;</p>
+<p local-id=3D"b10879da2ce2">&nbsp;N/A</p>
+</td>
+</tr>
+<tr data-local-id=3D"973b582f-a892-4ec5-b148-7822f50d5031">
+<td data-local-id=3D"b9c6edab-3c79-4ae5-8ebe-d18121a17471" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"0efaedbc78b9">Mockup de mensaje de error&nbsp;</p>
+</td>
+<td data-local-id=3D"11aeaea2-c1a4-4298-860f-c8a314a7ebfa" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"0837e0275f0c">Dise=C3=B1o de muestra que muestra los mensaje=
+s de error, validaciones o alertas del sistema presentados a los usuarios.&=
+nbsp;</p>
+<p local-id=3D"f9cd7044204f">&nbsp;N/A</p>
+</td>
+</tr>
+<tr data-local-id=3D"48047610-5426-4b54-9f99-5bb1fc7b633f">
+<td data-local-id=3D"e25fcc6f-bd25-484c-ade1-f328f5c2af6b" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"29ad77babc81">Dise=C3=B1o aprobado por&nbsp;</p>
+</td>
+<td data-local-id=3D"7907d47c-1f33-4b25-84c3-4e9a0b2217f7" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"d67d043787ad">Nombre y rol de los interesados que revisaron =
+y aprobaron el dise=C3=B1o final.&nbsp;</p>
+<p local-id=3D"50d4f937767f">&nbsp;</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"09ddb1017fb3"></p>
+<p local-id=3D"cea9a61e1e24"></p>
+<p local-id=3D"a178f6213790"></p>
+<p local-id=3D"309167cafdfc"></p>
+<p local-id=3D"8426286fe323"><a href=3D"https://elementfleet.atlassian.net/=
+wiki/pages/resumedraft.action?draftId=3D6238634029&amp;draftShareId=3D438d7=
+d9f-e9ae-4ccd-aaa4-7f7a7a4195bb" rel=3D"nofollow">=E2=86=91 Back to the top=
+</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"3e1967c4" id=3D"US008_26057_MX_ReturnsModule_Enviarcorreoco=
+nlasolicitudderecolecci=C3=B3nalproveedor-Documentodesoluci=C3=B3nt=C3=A9cn=
+ica"><strong>Documento de soluci=C3=B3n t=C3=A9cnica</strong></h2>
+</div>
+</div>
+<p local-id=3D"64eb3a3fed0d"></p>
+<p local-id=3D"ee589469c565"><strong>[EnlaceAlDocumentoT=C3=A9cnico]</stron=
+g></p>
+<p local-id=3D"cb121bd46497"><a href=3D"https://elementfleet.atlassian.net/=
+wiki/pages/resumedraft.action?draftId=3D6238634029&amp;draftShareId=3D438d7=
+d9f-e9ae-4ccd-aaa4-7f7a7a4195bb" rel=3D"nofollow">=E2=86=91 Back to the top=
+</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"4817aba2" id=3D"US008_26057_MX_ReturnsModule_Enviarcorreoco=
+nlasolicitudderecolecci=C3=B3nalproveedor-Anexos"><strong>Anexos</strong></=
+h2>
+</div>
+</div>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"2c=
+3ab5c5" data-table-display-mode=3D"default" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"699bd261">
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"4e776350" valign=3D"=
+top" class=3D"confluenceTh">
+<p local-id=3D"58e9bd53"><strong>Req. No Funcional</strong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"670c2f89" valign=3D"=
+top" class=3D"confluenceTh">
+<p local-id=3D"2a8d0b25"><strong>Nombre del requerimiento no funcional</str=
+ong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"4a7d516a" valign=3D"=
+top" class=3D"confluenceTh">
+<p local-id=3D"06e47071"><strong>Descripci=C3=B3n</strong></p>
+</th>
+</tr>
+<tr data-local-id=3D"730d04ac">
+<td data-local-id=3D"b0f2f8e4-a2f1-4089-84b7-1a6a38c9b5dd" class=3D"conflue=
+nceTd">
+<p local-id=3D"d48f0d18118e">RNF01</p>
+</td>
+<td data-local-id=3D"4b04e70f-7d62-4003-a7f2-08c1f428bff5" class=3D"conflue=
+nceTd">
+<p local-id=3D"c4597e0c083b">Dise=C3=B1o de los correo electr=C3=B3nicos</p=
+>
+</td>
+<td data-local-id=3D"31b6fbeb-ac2e-476d-af09-fa1cf21a437b" class=3D"conflue=
+nceTd">
+<p local-id=3D"f379ce5710b3">El dise=C3=B1o gr=C3=A1fico, encabezados y pie=
+ de p=C3=A1gina de los correos electr=C3=B3nicos son manejados por el servi=
+cio institucional de Element por lo que =C3=BAnicamente es necesario propor=
+cionar al servicio de correos la informaci=C3=B3n de los destinatarios (pri=
+ncipal y con copia), el t=C3=ADtulo del correo y el contenido.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"41992283f6f6"></p>
+<p local-id=3D"4ad88ca9abcd"></p>
+    </div>
+</body>
+</html>
+------=_Part_0_1113422934.1796343495819--

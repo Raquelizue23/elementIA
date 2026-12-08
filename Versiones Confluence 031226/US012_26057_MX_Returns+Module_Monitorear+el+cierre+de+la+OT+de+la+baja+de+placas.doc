@@ -1,0 +1,1190 @@
+Date: Fri, 4 Dec 2026 00:19:03 +0000 (UTC)
+Message-ID: <586413820.47.1796343543425@7a7a1296b683>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_46_1078413285.1796343543425"
+
+------=_Part_46_1078413285.1796343543425
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>US012_26057_MX_Returns Module_Monitorear el cierre de la OT de l=
+a baja de placas</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>US012_26057_MX_Returns Module_Monitorear el cierre de la OT de la b=
+aja de placas</h1>
+    <div class=3D"Section1">
+        <h1 local-id=3D"6864d4b1" style=3D"text-align: center;" id=3D"US012=
+_26057_MX_ReturnsModule_MonitorearelcierredelaOTdelabajadeplacas-=C3=8DNDIC=
+E"><strong>=C3=8DNDICE</strong></h1>
+<p local-id=3D"09c31b3f95cf"><span class=3D"confluence-anchor-link" id=3D"U=
+S012_26057_MX_ReturnsModule_MonitorearelcierredelaOTdelabajadeplacas-Top"><=
+span class=3D"confluence-anchor-link" id=3D"Top"></span></span></p>
+<style type=3D"text/css">/*<![CDATA[*/
+div.rbtoc1796343543398 {padding: 0px;}
+div.rbtoc1796343543398 ul {list-style: disc;margin-left: 0px;}
+div.rbtoc1796343543398 li {margin-left: 0px;padding-left: 0px;}
+
+/*]]>*/</style>
+<div class=3D"toc-macro rbtoc1796343543398">
+<ul class=3D"toc-indentation">
+<li><a href=3D"#US012_26057_MX_ReturnsModule_MonitorearelcierredelaOTdelaba=
+jadeplacas-=C3=8DNDICE">=C3=8DNDICE</a></li>
+<li><a href=3D"#US012_26057_MX_ReturnsModule_MonitorearelcierredelaOTdelaba=
+jadeplacas-Registrodecambios">Registro de cambios</a></li>
+<li><a href=3D"#US012_26057_MX_ReturnsModule_MonitorearelcierredelaOTdelaba=
+jadeplacas-Historiadeusuario">Historia de usuario</a>
+<ul class=3D"toc-indentation">
+<li><a href=3D"#US012_26057_MX_ReturnsModule_MonitorearelcierredelaOTdelaba=
+jadeplacas-Descripci=C3=B3n">Descripci=C3=B3n</a></li>
+<li><a href=3D"#US012_26057_MX_ReturnsModule_MonitorearelcierredelaOTdelaba=
+jadeplacas-Rolesactivos">Roles activos</a></li>
+<li><a href=3D"#US012_26057_MX_ReturnsModule_MonitorearelcierredelaOTdelaba=
+jadeplacas-Criteriosdeaceptaci=C3=B3n">Criterios de aceptaci=C3=B3n</a></li=
+>
+<li><a href=3D"#US012_26057_MX_ReturnsModule_MonitorearelcierredelaOTdelaba=
+jadeplacas-Fueradealcance">Fuera de alcance</a></li>
+<li><a href=3D"#US012_26057_MX_ReturnsModule_MonitorearelcierredelaOTdelaba=
+jadeplacas-Reglasdenegocio">Reglas de negocio</a></li>
+<li><a href=3D"#US012_26057_MX_ReturnsModule_MonitorearelcierredelaOTdelaba=
+jadeplacas-Dise=C3=B1osdepantallas(ToBe)">Dise=C3=B1os de pantallas (To Be)=
+</a></li>
+<li><a href=3D"#US012_26057_MX_ReturnsModule_MonitorearelcierredelaOTdelaba=
+jadeplacas-Documentodesoluci=C3=B3nt=C3=A9cnica">Documento de soluci=C3=B3n=
+ t=C3=A9cnica</a></li>
+<li><a href=3D"#US012_26057_MX_ReturnsModule_MonitorearelcierredelaOTdelaba=
+jadeplacas-Anexos">Anexos</a></li>
+</ul></li>
+</ul>
+</div>
+<p local-id=3D"cac82aecadd6"></p>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"68=
+07325e" data-table-display-mode=3D"default" class=3D"confluenceTable">
+<colgroup>
+<col style=3D"width: 116.0px;">
+<col style=3D"width: 268.0px;">
+<col style=3D"width: 135.0px;">
+<col style=3D"width: 241.0px;">
+</colgroup>
+<tbody>
+<tr data-local-id=3D"82e6262e-2047-4e8d-91cf-08703ce72888">
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"70689d56-8b63-4d66-a=
+4ab-ef1b5672c87b" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"d59edb4da958"><strong>Proyecto</strong></p>
+</th>
+<th data-highlight-colour=3D"#ffffff" colspan=3D"3" data-local-id=3D"59adfc=
+49-148e-49d0-a89d-3446202b9707" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"a269644ec0a0">PR-26057 MX Vehicle Returns Module</p>
+</th>
+</tr>
+<tr data-local-id=3D"30806ee6-18af-48b5-a90e-ebb6d1bcb39c">
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"5a288e3f-5b3e-4f1a-9=
+018-6c9ddf8aa4b6" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"5aec2af30a2a"><strong>Autor</strong></p>
+</td>
+<td colspan=3D"3" data-local-id=3D"615d63cb-4ba0-4745-84cb-fe1e0ef7cb07" va=
+lign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"d57409a0d39f"><a class=3D"confluence-userlink user-mention" =
+data-account-id=3D"611e68babe6c4300705b6c03" href=3D"https://elementfleet.a=
+tlassian.net/wiki/people/611e68babe6c4300705b6c03?ref=3Dconfluence" target=
+=3D"_blank" data-linked-resource-id=3D"2191032743" data-linked-resource-ver=
+sion=3D"1" data-linked-resource-type=3D"userinfo" data-base-url=3D"https://=
+elementfleet.atlassian.net/wiki">GGuijarroAvila</a></p>
+</td>
+</tr>
+<tr data-local-id=3D"650932fd-813c-454d-9d91-02e137d084aa">
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"3a27229a-054b-411b-9=
+49a-81faaf9a106c" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"a99043a015dc"><strong>Versi=C3=B3n</strong></p>
+</td>
+<td data-local-id=3D"0c8d44ed-f533-43d4-ab57-554804d02ae7" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"41bbaecee9c6">1.0</p>
+</td>
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"f10ef43f-c055-4f13-9=
+1cc-eec8ade84491" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"112991f267b4"><strong>Fecha de versi=C3=B3n</strong></p>
+</td>
+<td data-local-id=3D"f17c7a6d-adba-4827-a2a1-01dc25be2856" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"55d23b64c54c"><time datetime=3D"2026-11-27" class=3D"date-pa=
+st">27 Nov 2026</time></p>
+</td>
+</tr>
+<tr data-local-id=3D"cdb6d041-5e0e-4830-b478-2fe00416ed78">
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"7bb453ba-c4de-4458-9=
+da1-a11d9b760c88" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"66b5446f5d0b"><strong>Aprobado por</strong></p>
+</td>
+<td data-local-id=3D"53328da9-7c28-4008-acd0-8be6884cac7b" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"a6f29f40fb9d"><a class=3D"confluence-userlink user-mention" =
+data-account-id=3D"712020:6cbb1b2a-236c-45ab-831c-514c2c64fac1" href=3D"htt=
+ps://elementfleet.atlassian.net/wiki/people/712020:6cbb1b2a-236c-45ab-831c-=
+514c2c64fac1?ref=3Dconfluence" target=3D"_blank" data-linked-resource-id=3D=
+"4313251894" data-linked-resource-version=3D"1" data-linked-resource-type=
+=3D"userinfo" data-base-url=3D"https://elementfleet.atlassian.net/wiki">Ant=
+on, Alfonso Etian</a></p>
+</td>
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"5f185dfb-7073-4c72-9=
+2af-505913abf496" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"713a253ae8e8"><strong>Fecha de aprobaci=C3=B3n</strong></p>
+</td>
+<td data-local-id=3D"dd2c3155-9a55-4f11-be6a-1f2162e155b1" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"ac5f88d347d1">Dic 02,2026</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"a8c00e3b6d98"></p>
+<h1 local-id=3D"4ad5d5fb" id=3D"US012_26057_MX_ReturnsModule_Monitorearelci=
+erredelaOTdelabajadeplacas-Registrodecambios"><strong>Registro de cambios</=
+strong></h1>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"7c=
+c908fe" data-table-display-mode=3D"default" class=3D"confluenceTable">
+<tbody>
+<tr data-local-id=3D"2a039ed7-1943-4137-9369-cafb8ded1471">
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"a3b33f04-bdf4-42f9-9=
+9d0-6e9bacfe0858" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"f3519233a15c" style=3D"text-align: center;"><strong>Versi=C3=
+=B3n #</strong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"d15aa6ac-5c36-4075-b=
+83d-d790e0e98231" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"e5654868fb03" style=3D"text-align: center;"><strong>Motivo d=
+el cambio</strong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"4ce265cc-07a0-4c0e-a=
+6a0-d7a375e1b94a" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"93a3af11ee01" style=3D"text-align: center;"><strong>Realizad=
+o por</strong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"b42e5506-a2c7-43e3-8=
+41c-12a0326e5289" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"ee7827c720c3" style=3D"text-align: center;"><strong>Fecha de=
+l cambio</strong></p>
+</th>
+</tr>
+<tr data-local-id=3D"6a1e64e8-3027-428e-948d-e31bd9216c11">
+<td data-local-id=3D"646193ad-66ad-4ebf-a06a-a1f7c0de915b" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"f0e932ee2444">1.0</p>
+</td>
+<td data-local-id=3D"41d2982b-f3f4-4090-bdb4-594456310c2b" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"e25e721c684e">Creaci=C3=B3n del documento</p>
+</td>
+<td data-local-id=3D"b90c4843-6866-46f2-85ec-497a560e1c3b" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"9546e342e7fe"><a class=3D"confluence-userlink user-mention" =
+data-account-id=3D"611e68babe6c4300705b6c03" href=3D"https://elementfleet.a=
+tlassian.net/wiki/people/611e68babe6c4300705b6c03?ref=3Dconfluence" target=
+=3D"_blank" data-linked-resource-id=3D"2191032743" data-linked-resource-ver=
+sion=3D"1" data-linked-resource-type=3D"userinfo" data-base-url=3D"https://=
+elementfleet.atlassian.net/wiki">GGuijarroAvila</a></p>
+</td>
+<td data-local-id=3D"e7e4a3b3-85e5-4e99-95ab-6df95a83caa9" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"3640e3471249"><time datetime=3D"2026-11-27" class=3D"date-pa=
+st">27 Nov 2026</time></p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h1 local-id=3D"71171a66" id=3D"US012_26057_MX_ReturnsModule_Monitorearelci=
+erredelaOTdelabajadeplacas-Historiadeusuario"><strong>Historia de usuario</=
+strong></h1>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"03=
+e9a776" data-table-display-mode=3D"default" class=3D"confluenceTable">
+<colgroup>
+<col style=3D"width: 130.0px;">
+<col style=3D"width: 126.0px;">
+<col style=3D"width: 126.0px;">
+<col style=3D"width: 126.0px;">
+<col style=3D"width: 126.0px;">
+<col style=3D"width: 126.0px;">
+</colgroup>
+<tbody>
+<tr data-local-id=3D"0630b86c-df27-4062-bcc5-8fbc84a255bc">
+<td data-highlight-colour=3D"#deebff" colspan=3D"2" data-local-id=3D"ed167f=
+19-bea6-4e6a-9cfb-7df7997132be" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"45d90d28ad6a"><strong>T=C3=ADtulo de la historia de usuario:=
+</strong></p>
+</td>
+<td colspan=3D"4" data-local-id=3D"272661e1-c907-470c-91da-2ad70782a371" va=
+lign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"9547873c0da0">US012_26057_MX_Returns Module_Monitorear el ci=
+erre de la OT de la baja de placas&nbsp;</p>
+</td>
+</tr>
+<tr data-local-id=3D"81861be9-918b-4585-b575-6e8c6cc56ee1">
+<td data-highlight-colour=3D"#deebff" colspan=3D"2" data-local-id=3D"a45b26=
+d6-f6c3-4d4f-847a-4be7299a57a2" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"56789276044f"><strong>Enlace de Jira:</strong></p>
+</td>
+<td colspan=3D"4" data-local-id=3D"08b46b96-fdb0-4006-9d2c-f6c16b7835e3" va=
+lign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"8b602090055e"><span class=3D"confluence-jim-macro jira-issue=
+" data-jira-key=3D"P2MVR-2428" data-client-id=3D"SINGLE_5f212b48-2099-3ecb-=
+aa0c-ca3b26adcfaf_6259507262_5e68e3de219fb10cf9ede145"> <a href=3D"https://=
+elementfleet.atlassian.net/browse/P2MVR-2428" class=3D"jira-issue-key"><spa=
+n class=3D"aui-icon aui-icon-wait issue-placeholder"></span>P2MVR-2428</a> =
+- <span class=3D"summary">Getting issue details...</span> <span class=3D"au=
+i-lozenge aui-lozenge-subtle aui-lozenge-default issue-placeholder">STATUS<=
+/span> </span></p>
+</td>
+</tr>
+<tr data-local-id=3D"d64c55e2-5179-4b40-89c2-766293df0532">
+<td data-highlight-colour=3D"#deebff" colspan=3D"2" data-local-id=3D"b06a1d=
+b0-bdda-474b-97b1-8c27b3da4e15" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"4011eeb7a6db"><strong>Resumen:</strong></p>
+</td>
+<td colspan=3D"4" data-local-id=3D"76e07114-a28b-4fa6-b55f-4c016689beb9" va=
+lign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"8b995f05c013">Monitorear mediante proceso batch calendarizad=
+o (5:00 a.m. L-V) el estatus y el cierre de las =C3=93rdenes de Trabajo (OT=
+) de baja de placas consultando Collateral, actualizar el estatus de la OT =
+(=C2=ABEn tr=C3=A1mite=C2=BB a =C2=ABCerrada=C2=BB) en el m=C3=B3dulo de De=
+voluciones, registrar la fecha/hora en la que se identific=C3=B3 el cierre,=
+ actualizar el estatus de la solicitud de devoluci=C3=B3n a =C2=ABVenta o S=
+ubasta=C2=BB, registrar la trazabilidad en bit=C3=A1cora.</p>
+</td>
+</tr>
+<tr data-local-id=3D"ccb1ead6-5f2d-4db5-8d57-0c4a08bda707">
+<td data-highlight-colour=3D"#deebff" colspan=3D"2" data-local-id=3D"6136fd=
+47-da8a-4669-a9f8-9ae6ed2e1cce" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"4c876fb22c10"><strong>Requisitos funcionales:</strong></p>
+</td>
+<td colspan=3D"4" data-local-id=3D"56262d79-8bbe-4387-bbfd-21d0ea07d09a" va=
+lign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"8a1145906aa2">&nbsp;RF007</p>
+</td>
+</tr>
+<tr data-local-id=3D"2337463b-9e2f-4a75-9259-673207a7d42e">
+<td data-highlight-colour=3D"#e3fcef" data-local-id=3D"9dccc6eb-9f97-4e91-b=
+40e-8611868b22a9" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"4330a2c3d350"><strong>Estimaci=C3=B3n:</strong></p>
+</td>
+<td data-local-id=3D"cbc03f17-66ca-41b5-b353-67bae37e3c67" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"cb9f2d8c9432">8</p>
+</td>
+<td data-highlight-colour=3D"#fffae6" data-local-id=3D"d6fe266b-6094-4f9d-9=
+457-d1e19414c0ac" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"4cf4af73d08f"><strong>Sprint #:</strong></p>
+</td>
+<td data-local-id=3D"572a056c-882c-4b0f-acc7-6057a1ed1517" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"4ceb7b2d4389">2</p>
+</td>
+<td data-highlight-colour=3D"#eae6ff" data-local-id=3D"db3d1747-8b18-450f-a=
+3ea-56be10590595" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"406bda6e0d9f"><strong>Nivel de impacto de negocio:</strong><=
+/p>
+</td>
+<td data-local-id=3D"53527d2e-71bf-4590-908b-bcd39828f6ba" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"4bd274c3f7a1">Alto</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"c935414fdc05"></p>
+<p local-id=3D"1efd5759037f"></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"0447701c" id=3D"US012_26057_MX_ReturnsModule_Monitorearelci=
+erredelaOTdelabajadeplacas-Descripci=C3=B3n"><strong>Descripci=C3=B3n</stro=
+ng></h2>
+</div>
+</div>
+<p local-id=3D"21288bd91d04"><strong>Como</strong> Agente de EOL</p>
+<p local-id=3D"d9cf53d98b8c"><strong>Necesito</strong> que el sistema monit=
+oree mediante un proceso batch calendarizado (5:00 a.m. L-V) el estatus de =
+las =C3=93rdenes de Trabajo de baja de placas en Collateral hasta su cierre=
+, actualizando el estatus de la OT y de la solicitud de devoluci=C3=B3n en =
+el m=C3=B3dulo de devoluciones</p>
+<p local-id=3D"54c11edb57d1"><strong>Para</strong> identificar oportunament=
+e cuando la baja de placas de la unidad ya fue oficialmente realizada, regi=
+strar la trazabilidad requerida en bit=C3=A1cora y habilitar el paso de la =
+unidad al proceso de =E2=80=9CVenta o Subasta=E2=80=9D.</p>
+<p local-id=3D"585bd8135124"></p>
+<p local-id=3D"eeb4f6a96f3f"></p>
+<p local-id=3D"c785f685632c" style=3D"margin-left: 180.0px;"><a href=3D"htt=
+ps://elementfleet.atlassian.net/wiki/pages/resumedraft.action?draftId=3D625=
+9507262&amp;draftShareId=3D909f8782-c681-48ec-8be5-a7d9c7283870" rel=3D"nof=
+ollow">=E2=86=91 Back to the top</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"6eaf460f" id=3D"US012_26057_MX_ReturnsModule_Monitorearelci=
+erredelaOTdelabajadeplacas-Rolesactivos"><strong>Roles activos</strong></h2=
+>
+</div>
+</div>
+<p local-id=3D"c7a4f73e4c4c">Agente de EOL</p>
+<p local-id=3D"abb0393448d7"></p>
+<p local-id=3D"5510a9b7631d"></p>
+<p local-id=3D"6360cfd75dae" style=3D"margin-left: 180.0px;"><a href=3D"htt=
+ps://elementfleet.atlassian.net/wiki/pages/resumedraft.action?draftId=3D625=
+9507262&amp;draftShareId=3D909f8782-c681-48ec-8be5-a7d9c7283870" rel=3D"nof=
+ollow">=E2=86=91 Back to the top</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"526add69" id=3D"US012_26057_MX_ReturnsModule_Monitorearelci=
+erredelaOTdelabajadeplacas-Criteriosdeaceptaci=C3=B3n"><strong>Criterios de=
+ aceptaci=C3=B3n</strong></h2>
+</div>
+</div>
+<p local-id=3D"d2ffb7582567"></p>
+<p local-id=3D"33de8f4b03d3"><strong>CA01_US012_26057_MX_Returns Module_Eje=
+cuci=C3=B3n del proceso batch calendarizado (5:00 a.m. L-V) y selecci=C3=B3=
+n de =C3=B3rdenes activas</strong></p>
+<p local-id=3D"596cdf699acc"><strong>Dado que</strong></p>
+<p local-id=3D"bf9205820acd">Existen solicitudes de devoluci=C3=B3n activas=
+ registradas en el m=C3=B3dulo de devoluciones de Remarketing Tool en estat=
+us &lt;&lt;Baja de placas&gt;&gt; y el registro del estatus de la OT de baj=
+a de placas a=C3=BAn tiene el estatus &lt;&lt;En tr=C3=A1mite&gt;&gt;</p>
+<p local-id=3D"5377db00acef"><strong>Cuando</strong> se alcanza la hora de =
+ejecuci=C3=B3n programada <strong>[RN01]</strong></p>
+<p local-id=3D"f4fad4c15099"><strong>Entonces</strong></p>
+<p local-id=3D"7d281b4c9cb6">El sistema inicia el proceso batch de monitore=
+o e identifica y recupera todas las solicitudes de devoluci=C3=B3n (y su co=
+rrespondiente OT de baja de placas) que se encuentran en el estatus =E2=80=
+=9CBaja de placas=E2=80=9D y cuentan con una Orden de Trabajo (OT) de baja =
+de placas relacionada cuyo estatus sea igual a =C2=ABEn tr=C3=A1mite=C2=BB =
+<strong>[RN02]</strong></p>
+<p local-id=3D"69d81dd51206">&nbsp;</p>
+<p local-id=3D"cb4ae98871f4">&nbsp;</p>
+<p local-id=3D"ddd0e0d672f9"><strong>CA02_US012_26057_MX_Returns Module_Sin=
+cronizaci=C3=B3n autom=C3=A1tica de estatus de la OT (=C2=ABEn tr=C3=A1mite=
+=C2=BB a =C2=ABCerrada=C2=BB)</strong></p>
+<p local-id=3D"94f8408394df"><strong>Dado que</strong></p>
+<p local-id=3D"07ee438a1d02">El proceso batch recupera la lista de OT de ba=
+ja de placas del listado obtenido en el <strong>[CA01]</strong></p>
+<p local-id=3D"6a176a465480"><strong>Cuando</strong> consulta la interfaz d=
+e servicios de Collateral para cada identificador de OT</p>
+<p local-id=3D"117b3d368cfd"><strong>Entonces</strong></p>
+<p local-id=3D"34f24c2e925f">El sistema obtiene el estatus vigente reportad=
+o por Collateral</p>
+<p local-id=3D"fd6b478623ac"><strong>Y</strong> si Collateral reporta un av=
+ance o cambio de estatus a =E2=80=9CCerrado=E2=80=9D respecto al valor alma=
+cenado en Remarketing Tool ejecuta las acciones de cierre especificadas en =
+los criterios de aceptaci=C3=B3n <strong>[CA03, CA04, CA05]</strong></p>
+<p local-id=3D"729a8f358709">En otro caso no se realizan acciones sobre la =
+solicitud de devoluci=C3=B3n y su OT de baja de placas relacionada</p>
+<p local-id=3D"51249db65174">&nbsp;</p>
+<p local-id=3D"146e98be454a">&nbsp;</p>
+<p local-id=3D"288a62f42b75"><strong>CA03_US012_26057_MX_Returns Module_Reg=
+istro definitivo de fecha y hora de cierre de la OT</strong></p>
+<p local-id=3D"f69c296ef3df"><strong>Dado que</strong></p>
+<p local-id=3D"3e0cd8618fcd">Una OT en seguimiento es reportada con estatus=
+ =C2=ABCerrada=C2=BB por Collateral (v=C3=ADa proceso batch) <strong>[RN07]=
+</strong></p>
+<p local-id=3D"5d818c11d9a6"><strong>Cuando</strong> el sistema guarda la a=
+ctualizaci=C3=B3n</p>
+<p local-id=3D"d2d1442cb461"><strong>Entonces</strong></p>
+<p local-id=3D"ddbe8a0d2d05">Actualiza el estatus de la OT de baja de placa=
+s en los registros del m=C3=B3dulo de Devoluciones con el estatus =E2=80=9C=
+Cerrada=E2=80=9D <strong>[RN03] [RN07] [RN08]</strong></p>
+<p local-id=3D"12b2c2121b15">Registra la fecha y hora en la que el proceso =
+batch del m=C3=B3dulo de devoluciones identific=C3=B3 el estatus de cerrado=
+ de la OT en Collateral <strong>[RN05]</strong></p>
+<p local-id=3D"2cb0dd9ada99">Y excluye del monitoreo del proceso batch para=
+ esa solicitud en subsecuentes ejecuciones</p>
+<p local-id=3D"4a3d9ba1fe30">Y mantiene la orden vinculada a la solicitud e=
+n modo de s=C3=B3lo lectura, conservando la trazabilidad de su identificado=
+r y fechas</p>
+<p local-id=3D"cf1f9da6518b">&nbsp;</p>
+<p local-id=3D"e6fdbb3f2ecd">&nbsp;</p>
+<p local-id=3D"a00868091ec0"><strong>CA04_US012_26057_MX_Returns Module_Act=
+ualizaci=C3=B3n autom=C3=A1tica del estatus de la solicitud de devoluci=C3=
+=B3n a =C2=ABVenta o Subasta=C2=BB</strong></p>
+<p local-id=3D"c02370ad30c8"><strong>Dado que</strong></p>
+<p local-id=3D"0d02235585c6">La OT de baja de placas relacionada a la solic=
+itud de devoluci=C3=B3n cambia al estatus =C2=ABCerrada=C2=BB (v=C3=ADa pro=
+ceso batch)</p>
+<p local-id=3D"afcdf6317f07"><strong>Cuando</strong> el sistema confirma el=
+ registro del cierre de la OT <strong>[RN07]</strong></p>
+<p local-id=3D"22dd2438c5fa"><strong>Entonces</strong></p>
+<p local-id=3D"d900540ffdf1">Actualiza el estatus de la Solicitud de Devolu=
+ci=C3=B3n a =E2=80=9CVenta o Subasta=E2=80=9D <strong>[RN04]</strong></p>
+<p local-id=3D"c5ecca2a7b44">&nbsp;</p>
+<p local-id=3D"462a562f1fb1">&nbsp;</p>
+<p local-id=3D"dc6db5c1b342"><strong>CA05_US012_26057_MX_Returns Module_Reg=
+istro en bit=C3=A1cora de auditor=C3=ADa de los cambios de estatus</strong>=
+</p>
+<p local-id=3D"b53b4583605c"><strong>Dado que</strong></p>
+<p local-id=3D"f689b4328e41">Se produce una actualizaci=C3=B3n en el estatu=
+s de la OT o el cambio de la solicitud al estatus =C2=ABVenta o Subasta=C2=
+=BB (v=C3=ADa proceso batch de las 5:00 a.m. L-V)</p>
+<p local-id=3D"723c36db7faf"><strong>Cuando</strong> el cambio es confirmad=
+o en base de datos</p>
+<p local-id=3D"2067b1a371c7"><strong>Entonces</strong></p>
+<p local-id=3D"add797301563">El sistema registra una entrada en la bit=C3=
+=A1cora de auditor=C3=ADa <strong>[RN06]</strong></p>
+<p local-id=3D"2e49ddad56e2">&nbsp;</p>
+<p local-id=3D"b3ec7f89271f">&nbsp;</p>
+<p local-id=3D"795a5e4841c3"><strong>CA06_US012_26057_MX_Returns Module_Tra=
+tamiento de fallos de comunicaci=C3=B3n o indisponibilidad con Collateral</=
+strong></p>
+<p local-id=3D"582d95a67747"><strong>Dado que</strong></p>
+<p local-id=3D"9754ef988fa2">El sistema intenta consultar el estatus de una=
+ OT en Collateral (v=C3=ADa batch de las 5:00 a.m. L-V o mediante)</p>
+<p local-id=3D"e829f937545f"><strong>Cuando</strong> el servicio de Collate=
+ral no responde, reporta un error HTTP 5xx, agota el tiempo de espera (time=
+out)</p>
+<p local-id=3D"17761db8fcf8"><strong>Entonces</strong> el sistema:</p>
+<p local-id=3D"3e48c1cecb4c">No altera el estatus actual de la OT ni de la =
+solicitud de devoluci=C3=B3n, evitando falsos cierres <strong>[RN09]</stron=
+g></p>
+<p local-id=3D"b312ee067106">El proceso batch, registra el error en los log=
+s t=C3=A9cnicos del sistema con el mensaje</p>
+<p local-id=3D"a0359c931c28">=C2=ABEl servicio de Collateral no responde, I=
+ntenta m=C3=A1s tarde&gt;&gt;</p>
+<p local-id=3D"356801bff870">Y en el m=C3=B3dulo de devoluciones se mantien=
+e la actualizaci=C3=B3n del estatus de la OT de baja de placas para las sol=
+icitudes que si pudieron ser procesadas</p>
+<p local-id=3D"c3544b5776f2">Y no se registran los cambios de estatus en el=
+ m=C3=B3dulo de devoluciones, para la solicitud de la devoluci=C3=B3n en do=
+nde se detect=C3=B3 el problema, ni en las siguientes solicitudes no proces=
+adas</p>
+<p local-id=3D"c31ffe93ee57">El proceso batch finaliza su ejecuci=C3=B3n.</=
+p>
+<p local-id=3D"c93469aabe60"></p>
+<p local-id=3D"64b234e03813" style=3D"margin-left: 180.0px;"><a href=3D"htt=
+ps://elementfleet.atlassian.net/wiki/pages/resumedraft.action?draftId=3D625=
+9507262&amp;draftShareId=3D909f8782-c681-48ec-8be5-a7d9c7283870" rel=3D"nof=
+ollow">=E2=86=91 Back to the top</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"7b811dcb" id=3D"US012_26057_MX_ReturnsModule_Monitorearelci=
+erredelaOTdelabajadeplacas-Fueradealcance"><strong>Fuera de alcance</strong=
+></h2>
+</div>
+</div>
+<p local-id=3D"c97f98130699">La captura y validaci=C3=B3n del Id de la OT d=
+e baja de placas y la consulta del estatus de la OT en pantalla; esta funci=
+onalidad se encuentra documentada en su respectiva historia de usuario.</p>
+<p local-id=3D"0b5754318947">Creaci=C3=B3n de la OT de baja de placas en Co=
+llateral.</p>
+<p local-id=3D"45cc6391760f">La funcionalidad de consulta y eliminaci=C3=B3=
+n de los archivos de comprobantes registrados en Collateral, ya que dichas =
+funcionalidades es parte de la herramienta de Collateral.</p>
+<p local-id=3D"9a7dae34dbf9">La gesti=C3=B3n interna del tr=C3=A1mite vehic=
+ular ante gestores, secretar=C3=ADas de movilidad estatales o SCT y el pago=
+ de derechos o aranceles vehiculares dentro de Collateral.</p>
+<p local-id=3D"3ac8b298a52f">&nbsp;La captura de datos comerciales, selecci=
+=C3=B3n de modalidad (Venta o Subasta) y asignaci=C3=B3n de comprador o sub=
+astador; esta funcionalidad se encuentra descrita en su correspondiente his=
+toria de usuario.</p>
+<p local-id=3D"c8df073803f6">El registro de liquidaci=C3=B3n, cobro/pago y =
+cierre definitivo de la solicitud de devoluci=C3=B3n; la funcionalidad se e=
+ncuentra descrita en su correspondiente historia de usuario.</p>
+<p local-id=3D"01f3ebd3f062"></p>
+<p local-id=3D"31e57887bfbf"></p>
+<p local-id=3D"a0e808c0557c"><a href=3D"https://elementfleet.atlassian.net/=
+wiki/pages/resumedraft.action?draftId=3D6259507262&amp;draftShareId=3D909f8=
+782-c681-48ec-8be5-a7d9c7283870" rel=3D"nofollow">=E2=86=91 Back to the top=
+</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"2f6209ab" id=3D"US012_26057_MX_ReturnsModule_Monitorearelci=
+erredelaOTdelabajadeplacas-Reglasdenegocio"><strong>Reglas de negocio</stro=
+ng></h2>
+</div>
+</div>
+<p local-id=3D"742f2e7bf2fa"></p>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"51=
+ac992b" data-table-display-mode=3D"default" class=3D"confluenceTable">
+<colgroup>
+<col style=3D"width: 117.0px;">
+<col style=3D"width: 222.0px;">
+<col style=3D"width: 419.0px;">
+</colgroup>
+<tbody>
+<tr data-local-id=3D"dc3de8f6-78e5-444b-964e-5233ef924e25">
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"25d9abf3-a9bf-456b-b=
+cf8-9fe635ad3d5e" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"3301979288b8"><strong>Regla de negocio #</strong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"16670ea5-0a79-4479-9=
+518-bf3fbb7ff2fc" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"7d77a9715827"><strong>Nombre de la regla</strong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"485913dd-02d7-4412-a=
+f4e-dfc066106abd" valign=3D"top" class=3D"confluenceTh">
+<p local-id=3D"4167ef4c1caf"><strong>Descripci=C3=B3n</strong></p>
+</th>
+</tr>
+<tr data-local-id=3D"64bd00fa-6997-42a8-b7df-8889c5b5fd96">
+<td data-local-id=3D"ec3ee640-7d26-4e39-95d2-e1204dabd2f5" class=3D"conflue=
+nceTd">
+<p local-id=3D"9d12d8fecfe5">RN01</p>
+</td>
+<td data-local-id=3D"cd2ddf7d-72be-402e-a5df-9b3caef965a0" class=3D"conflue=
+nceTd">
+<p local-id=3D"0df539c2ae46">Calendarizaci=C3=B3n del proceso batch de moni=
+toreo</p>
+</td>
+<td data-local-id=3D"baf18c26-4ddb-4089-b5c7-f1dfda8f3ef7" class=3D"conflue=
+nceTd">
+<p local-id=3D"2ff9bde81d04">El proceso batch de monitoreo de =C3=93rdenes =
+de Trabajo se ejecuta autom=C3=A1ticamente de lunes a viernes a las 5:00 a.=
+m. (hora local de la Ciudad de M=C3=A9xico).</p>
+</td>
+</tr>
+<tr data-local-id=3D"cf9eb9ea-1930-4694-9384-94a0c861f489">
+<td data-local-id=3D"1bfdbfb4-7738-4c28-be2c-f9aca8a5188b" class=3D"conflue=
+nceTd">
+<p local-id=3D"8fe9e7039438">RN02</p>
+</td>
+<td data-local-id=3D"670c7883-c753-4b5e-94b9-cd213feb5a96" class=3D"conflue=
+nceTd">
+<p local-id=3D"a4515b4da7ab">Monitoreo de solicitudes de devoluci=C3=B3n co=
+n OTs en estatus igual a En tr=C3=A1mite</p>
+</td>
+<td data-local-id=3D"670cd7b3-0a55-43c5-96bc-31365b0cafc6" class=3D"conflue=
+nceTd">
+<p local-id=3D"53e24c08ca4e">El proceso batch debe consultar en el m=C3=B3d=
+ulo de devoluciones de Remarketing tool todas las solicitudes activas con u=
+na OT de baja de placas relacionada que tenga registrado un estatus igual a=
+ =C2=ABEn tr=C3=A1mite=C2=BB, para posteriormente consultar el estatus de l=
+as OTs en Collateral para acutalizar su estatus (abarcando tanto las OT ori=
+ginadas mediante solicitud directa de Element como aquellas capturadas y va=
+lidadas a partir de la gesti=C3=B3n del proveedor de recolecci=C3=B3n).</p>
+</td>
+</tr>
+<tr data-local-id=3D"8f26439be2be">
+<td data-local-id=3D"150a70c0-515e-470e-9091-feaeb58b9326" class=3D"conflue=
+nceTd">
+<p local-id=3D"c683ec79cc70">RN03</p>
+</td>
+<td data-local-id=3D"1cbfe447-09b3-4dde-b79b-9caa390e0fbe" class=3D"conflue=
+nceTd">
+<p local-id=3D"cc3da00f9e18">Estados operativos reconocidos de la OT en el =
+m=C3=B3dulo de devoluciones de Remarketing tool</p>
+</td>
+<td data-local-id=3D"33d04e22-dc43-4b5e-9629-1988f81d5f0a" class=3D"conflue=
+nceTd">
+<p local-id=3D"7919da7a317e">Para efectos del seguimiento en Remarketing To=
+ol, los estados operativos reconocidos de la OT de baja de placas son:</p>
+<p local-id=3D"69a0d1349811">=C2=AB<strong>En tr=C3=A1mite</strong>=C2=BB (=
+tr=C3=A1mite en curso ante autoridades)</p>
+<p local-id=3D"fe8a2c7eab59">=C2=AB<strong>Cerrada</strong>=C2=BB (tr=C3=A1=
+mite formalmente concluido con placas dadas de baja).</p>
+</td>
+</tr>
+<tr data-local-id=3D"06bfb3a47895">
+<td data-local-id=3D"a2f7670b-0559-45c8-a721-f6f21f5eb7b7" class=3D"conflue=
+nceTd">
+<p local-id=3D"3ae021ce49e7">RN04</p>
+</td>
+<td data-local-id=3D"4d79eabe-a109-4154-9810-76e47d47b0ac" class=3D"conflue=
+nceTd">
+<p local-id=3D"a5e999fac6e8">Cambio autom=C3=A1tico de la solicitud a Venta=
+ o Subasta</p>
+</td>
+<td data-local-id=3D"861040fa-1a33-486d-81b0-28a27cda8466" class=3D"conflue=
+nceTd">
+<p local-id=3D"0386ac7474fa">Al confirmarse el estatus =C2=ABCerrada=C2=BB =
+de la OT en Collateral, el sistema actualiza autom=C3=A1ticamente el estatu=
+s de la solicitud de devoluci=C3=B3n a =C2=ABVenta o Subasta=C2=BB (registr=
+ado en bit=C3=A1cora como =C2=ABVenta o Subasta=C2=BB) y habilita el avance=
+ a la Etapa 6.</p>
+</td>
+</tr>
+<tr data-local-id=3D"61af46297751">
+<td data-local-id=3D"29622710-37b6-40c6-9bc4-c045e6180c8c" class=3D"conflue=
+nceTd">
+<p local-id=3D"173c706046b2">RN05</p>
+</td>
+<td data-local-id=3D"4ec9f5e1-3be5-4249-b11d-84a3e9676c1b" class=3D"conflue=
+nceTd">
+<p local-id=3D"d13940aaf4ea">Registro de fecha y hora de cierre</p>
+</td>
+<td data-local-id=3D"4e025520-840f-4269-a439-03d2e0d6c462" class=3D"conflue=
+nceTd">
+<p local-id=3D"6d9c24ff7a38">Cuando una OT adquiera el estatus =C2=ABCerrad=
+a=C2=BB, el sistema debe registrar de forma permanente la fecha y hora en l=
+a que Remarketing tool identific=C3=B3 el cierre de la OT en Collateral.</p=
+>
+<p local-id=3D"00a151c344cd">Una vez registradas, estas no podr=C3=A1n ser =
+modificadas y la orden deber=C3=A1 excluirse de los ciclos posteriores de m=
+onitoreo batch.</p>
+</td>
+</tr>
+<tr data-local-id=3D"0a703d74d8f0">
+<td data-local-id=3D"d5aa11cb-a35a-4b71-9715-7c6a902a9def" class=3D"conflue=
+nceTd">
+<p local-id=3D"b06d630325e7">RN06</p>
+</td>
+<td data-local-id=3D"a5dbea99-6490-4832-b9d2-cc001beed796" class=3D"conflue=
+nceTd">
+<p local-id=3D"c60a5ceb857a">Estructura de la bit=C3=A1cora de auditor=C3=
+=ADa</p>
+</td>
+<td data-local-id=3D"0aca1a42-4a45-4ed3-b555-5d67e65e9506" class=3D"conflue=
+nceTd">
+<p local-id=3D"7013a5e47e40">Toda confirmaci=C3=B3n de cambio de estatus de=
+ la solicitud de devoluci=C3=B3n debe almacenar obligatoriamente en bit=C3=
+=A1cora la siguiente informaci=C3=B3n:</p>
+<ol start=3D"1" local-id=3D"413da028efbf">
+<li local-id=3D"89dd48134848">
+<p local-id=3D"c6c38d9d845b">Usuario o proceso que registr=C3=B3 el cambio =
+del estatus (nombre/identificador del usuario operativo o identificador del=
+ proceso batch del sistema `SYSTEM_BATCH_OT`).</p>
+</li>
+</ol>
+<ol start=3D"2" local-id=3D"b31e82c33673">
+<li local-id=3D"c24681c1f613">
+<p local-id=3D"3c92ea9d9234">Fecha y hora del registro (timestamp est=C3=A1=
+ndar ISO).</p>
+</li>
+</ol>
+<ol start=3D"3" local-id=3D"cce9bcd79ddb">
+<li local-id=3D"4f59ffd38877">
+<p local-id=3D"0bdce95019cc">Estatus anterior (ej. =E2=80=9CEntrega a patio=
+=E2=80=9D, =E2=80=9CBaja de placas=E2=80=9D).</p>
+</li>
+</ol>
+<ol start=3D"4" local-id=3D"7297128313ae">
+<li local-id=3D"e9878dbe5d18">
+<p local-id=3D"e01f59072ece">Nuevo estatus (ej. =C2=ABVenta o Subasta=C2=BB=
+, =C2=ABCerrada=C2=BB).</p>
+</li>
+</ol>
+</td>
+</tr>
+<tr data-local-id=3D"ca96481be782">
+<td data-local-id=3D"6194db9a-e7ad-4eb1-a7be-aa1d7a11984f" class=3D"conflue=
+nceTd">
+<p local-id=3D"cfacccd49852">RN07</p>
+</td>
+<td data-local-id=3D"2a259f3c-0b24-44e4-bfd7-3adfee323791" class=3D"conflue=
+nceTd">
+<p local-id=3D"4873307f4529">Equivalencias de estatus de OTs de baja de pla=
+cas</p>
+</td>
+<td data-local-id=3D"4a62c016-569f-43bf-a2bd-3cac2d7ca1c8" class=3D"conflue=
+nceTd">
+<p local-id=3D"04a3f60626c9">Equivalencias del registro del estatus de OTs =
+de baja de placas en el m=C3=B3dulo de Devoluciones vs Collateral:</p>
+<div class=3D"table-wrap">
+<table data-layout=3D"default" data-local-id=3D"01bfe734-184b-4c3e-969b-82c=
+5f4dd07a9" class=3D"confluenceTable">
+<colgroup>
+<col style=3D"width: 172.0px;">
+<col style=3D"width: 214.0px;">
+</colgroup>
+<tbody>
+<tr data-local-id=3D"98f2485d-44cc-4201-87a9-7a8061366ebf">
+<td data-local-id=3D"eaa08532-747f-43b3-867d-fe48108c6c55" class=3D"conflue=
+nceTd">
+<p local-id=3D"6f2625e85eda">Estatus en Devoluciones</p>
+</td>
+<td data-local-id=3D"e3a0da55-3ce4-4ab6-8cae-5e9bd20e4772" class=3D"conflue=
+nceTd">
+<p local-id=3D"cb2ea17b3fa5">Estatus en Collateral</p>
+</td>
+</tr>
+<tr data-local-id=3D"d2424202-6243-4993-b2fc-d4bcb63f362a">
+<td data-local-id=3D"167d5613-bd9b-4c89-8635-2220556d9025" class=3D"conflue=
+nceTd">
+<p local-id=3D"42e76b147b06">En tr=C3=A1mite</p>
+</td>
+<td data-local-id=3D"90afae95-7e78-4a5f-a0fb-cd5a354afcd8" class=3D"conflue=
+nceTd">
+<ul local-id=3D"ab232abb24ae">
+<li local-id=3D"d99b5f7cc0f7">
+<p local-id=3D"2c334549301d">Activo</p>
+</li>
+</ul>
+<ul local-id=3D"88ca6bae95be">
+<li local-id=3D"9df84c2b7d85">
+<p local-id=3D"05cf207fec62">Cancelado</p>
+</li>
+</ul>
+<ul local-id=3D"eda3fab7b6db">
+<li local-id=3D"a2c21bc99d7d">
+<p local-id=3D"1dbe45d9237e">Eliminado</p>
+</li>
+</ul>
+</td>
+</tr>
+<tr data-local-id=3D"0c5f757e-48be-4082-8963-64e879b26bd9">
+<td data-local-id=3D"981e7e79-d2a3-49b5-a931-90de61c18ce7" class=3D"conflue=
+nceTd">
+<p local-id=3D"23dd2891f4c9">Cerrada</p>
+</td>
+<td data-local-id=3D"1ddda049-21f9-4220-84fb-d34f0a4899ce" class=3D"conflue=
+nceTd">
+<p local-id=3D"ada580b2b6ca">Cerrado</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"3e59b9828715"></p>
+</td>
+</tr>
+<tr data-local-id=3D"e43201f822b9">
+<td data-local-id=3D"deb58aec-2ada-47e5-abd0-782f756dc265" class=3D"conflue=
+nceTd">
+<p local-id=3D"fbee76a52102">RN08</p>
+</td>
+<td data-local-id=3D"cc7a6910-5d7c-4266-929f-14fbcae6bf14" class=3D"conflue=
+nceTd">
+<p local-id=3D"38fadda3996e">Registro tras el cierre de OT</p>
+</td>
+<td data-local-id=3D"a2f55193-413f-4dc0-9f25-fbdddc0c6a64" class=3D"conflue=
+nceTd">
+<p local-id=3D"a1e1466edc52">Una vez que la OT adquiere el estatus =C2=ABCe=
+rrada=C2=BB, dicho estado es definitivo y no puede ser revertido a un estad=
+o abierto ni por el proceso batch ni por la interfaz de usuario.</p>
+</td>
+</tr>
+<tr data-local-id=3D"a9f3b2fbc7ca">
+<td data-local-id=3D"ca7599e0-cef4-49f0-9ef3-10b34a527813" class=3D"conflue=
+nceTd">
+<p local-id=3D"12cbdd303255">RN09</p>
+</td>
+<td data-local-id=3D"fd2c7831-9f4b-451c-8e89-e9cdd914fe60" class=3D"conflue=
+nceTd">
+<p local-id=3D"dd3b95785076">Manejo ante fallos de comunicaci=C3=B3n o indi=
+sponibilidad con Collateral</p>
+</td>
+<td data-local-id=3D"120c7074-bc02-481f-8064-c15fe707c1c0" class=3D"conflue=
+nceTd">
+<p local-id=3D"6e9ee811a039">Los errores temporales de conexi=C3=B3n, timeo=
+uts o indisponibilidad con Collateral no deben alterar el estatus de las =
+=C3=B3rdenes ni de las solicitudes en Remarketing Tool, registr=C3=A1ndose =
+en logs t=C3=A9cnicos para reintento en el siguiente ciclo batch.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"cfea4a0c69d0"></p>
+<p local-id=3D"f2befd7ce4ca"></p>
+<p local-id=3D"021fecac362b"></p>
+<p local-id=3D"715dfa298dd3"><a href=3D"https://elementfleet.atlassian.net/=
+wiki/pages/resumedraft.action?draftId=3D6259507262&amp;draftShareId=3D909f8=
+782-c681-48ec-8be5-a7d9c7283870" rel=3D"nofollow">=E2=86=91 Back to the top=
+</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"611c993e" id=3D"US012_26057_MX_ReturnsModule_Monitorearelci=
+erredelaOTdelabajadeplacas-Dise=C3=B1osdepantallas(ToBe)"><strong>Dise=C3=
+=B1os de pantallas (To Be)</strong></h2>
+</div>
+</div>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"52=
+2762fc" data-table-display-mode=3D"default" class=3D"confluenceTable">
+<colgroup>
+<col style=3D"width: 158.0px;">
+<col style=3D"width: 601.0px;">
+</colgroup>
+<tbody>
+<tr data-local-id=3D"a1bbf5a7-6f71-4072-b1ec-9a63afb9fed1">
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"5d03ff77-5606-47a5-a=
+58d-07b060647aea" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"f2f1a1ece382"><strong>Elemento de pantalla: </strong></p>
+</td>
+<td data-highlight-colour=3D"#deebff" data-local-id=3D"689df07d-c949-4e06-9=
+468-a6d4deecd82f" valign=3D"top" class=3D"confluenceTd">
+<p local-id=3D"4598a3804bd5"><strong>Pantalla </strong></p>
+</td>
+</tr>
+<tr data-local-id=3D"0103a3c6-8047-420a-b2c7-809b816ccd71">
+<td data-local-id=3D"2fe1057a-84f3-4559-b52b-6dfc50ce9c67" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"2d243f0f4933">Mockup de pantalla principal&nbsp;</p>
+</td>
+<td data-local-id=3D"e140dc91-f2de-4ef3-b7b2-3ac40054a325" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"28bdef8c263a">&nbsp;N/A&nbsp;</p>
+</td>
+</tr>
+<tr data-local-id=3D"8563e1f7-4d86-438d-8992-ef01309e602b">
+<td data-local-id=3D"446ed625-d39f-4e0d-b71f-d97988f4f3ea" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"92ee28969083">Mockup de vista de detalle&nbsp;</p>
+</td>
+<td data-local-id=3D"f39f941a9542" class=3D"confluenceTd">
+<p local-id=3D"ebe913031676">&nbsp;N/A&nbsp;</p>
+</td>
+</tr>
+<tr data-local-id=3D"3a94cbe4-5448-4c45-b0e3-13da3414ebb0">
+<td data-local-id=3D"03abf9ca-b06d-46e2-a540-d8271a504559" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"775460904195">Mockup(s) modal(es)&nbsp;</p>
+</td>
+<td data-local-id=3D"12f2e690-db52-4728-b775-bec015187425" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"10fdaae68f10">&nbsp;N/A&nbsp;</p>
+<p local-id=3D"415cff33cb27">&nbsp;</p>
+</td>
+</tr>
+<tr data-local-id=3D"96a5ec9d-1b16-4bf1-ba7f-88757075031e">
+<td data-local-id=3D"7a0b0e21-ad37-452a-ad6d-421e4db42353" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"87eab350d616">Mockup de exportaci=C3=B3n&nbsp;</p>
+</td>
+<td data-local-id=3D"64f9dcde-883c-4014-85a9-4979e2c2696c" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"8edc242e7ace">&nbsp;N/A&nbsp;</p>
+<p local-id=3D"376368310075">&nbsp;</p>
+</td>
+</tr>
+<tr data-local-id=3D"38f5d9f6-5643-4d32-aa20-d38f238c9108">
+<td data-local-id=3D"69bb204a-4d01-4810-a24b-82a1ff0a1ffb" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"7ef8adfa77a4">Mockup de estado vac=C3=ADo&nbsp;</p>
+</td>
+<td data-local-id=3D"1d2b3565-0195-4fa4-ba7f-534fd15b340c" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"5dacfc4d86b8">&nbsp;N/A&nbsp;</p>
+<p local-id=3D"b10879da2ce2">&nbsp;</p>
+</td>
+</tr>
+<tr data-local-id=3D"973b582f-a892-4ec5-b148-7822f50d5031">
+<td data-local-id=3D"b9c6edab-3c79-4ae5-8ebe-d18121a17471" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"0efaedbc78b9">Mockup de mensaje de error&nbsp;</p>
+</td>
+<td data-local-id=3D"11aeaea2-c1a4-4298-860f-c8a314a7ebfa" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"0837e0275f0c">&nbsp;N/A&nbsp;</p>
+<p local-id=3D"f9cd7044204f">&nbsp;</p>
+</td>
+</tr>
+<tr data-local-id=3D"48047610-5426-4b54-9f99-5bb1fc7b633f">
+<td data-local-id=3D"e25fcc6f-bd25-484c-ade1-f328f5c2af6b" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"29ad77babc81">Dise=C3=B1o aprobado por&nbsp;</p>
+</td>
+<td data-local-id=3D"7907d47c-1f33-4b25-84c3-4e9a0b2217f7" valign=3D"top" c=
+lass=3D"confluenceTd">
+<p local-id=3D"d67d043787ad"><a class=3D"confluence-userlink user-mention" =
+data-account-id=3D"712020:6cbb1b2a-236c-45ab-831c-514c2c64fac1" href=3D"htt=
+ps://elementfleet.atlassian.net/wiki/people/712020:6cbb1b2a-236c-45ab-831c-=
+514c2c64fac1?ref=3Dconfluence" target=3D"_blank" data-linked-resource-id=3D=
+"4313251894" data-linked-resource-version=3D"1" data-linked-resource-type=
+=3D"userinfo" data-base-url=3D"https://elementfleet.atlassian.net/wiki">Ant=
+on, Alfonso Etian</a> &nbsp;</p>
+<p local-id=3D"50d4f937767f">&nbsp;</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"309167cafdfc"></p>
+<p local-id=3D"8426286fe323"><a href=3D"https://elementfleet.atlassian.net/=
+wiki/pages/resumedraft.action?draftId=3D6259507262&amp;draftShareId=3D909f8=
+782-c681-48ec-8be5-a7d9c7283870" rel=3D"nofollow">=E2=86=91 Back to the top=
+</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"3e1967c4" id=3D"US012_26057_MX_ReturnsModule_Monitorearelci=
+erredelaOTdelabajadeplacas-Documentodesoluci=C3=B3nt=C3=A9cnica"><strong>Do=
+cumento de soluci=C3=B3n t=C3=A9cnica</strong></h2>
+</div>
+</div>
+<p local-id=3D"64eb3a3fed0d"></p>
+<p local-id=3D"ee589469c565"><strong>[EnlaceAlDocumentoT=C3=A9cnico]</stron=
+g></p>
+<p local-id=3D"cb121bd46497"><a href=3D"https://elementfleet.atlassian.net/=
+wiki/pages/resumedraft.action?draftId=3D6259507262&amp;draftShareId=3D909f8=
+782-c681-48ec-8be5-a7d9c7283870" rel=3D"nofollow">=E2=86=91 Back to the top=
+</a></p>
+<div class=3D"panel" style=3D"background-color: #DEEBFF;border-width: 1px;"=
+>
+<div class=3D"panelContent" style=3D"background-color: #DEEBFF;">
+<h2 local-id=3D"4817aba2" id=3D"US012_26057_MX_ReturnsModule_Monitorearelci=
+erredelaOTdelabajadeplacas-Anexos"><strong>Anexos</strong></h2>
+</div>
+</div>
+<p local-id=3D"33208252c42a">Requerimientos no funcionales</p>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"07=
+be3ad2" data-table-display-mode=3D"default" class=3D"confluenceTable">
+<colgroup>
+<col style=3D"width: 121.0px;">
+<col style=3D"width: 213.0px;">
+<col style=3D"width: 424.0px;">
+</colgroup>
+<tbody>
+<tr data-local-id=3D"689666f2">
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"7e6dbe50" valign=3D"=
+top" class=3D"confluenceTh">
+<p local-id=3D"3319a091"><strong>Req. no funcional #</strong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"7b319d24" valign=3D"=
+top" class=3D"confluenceTh">
+<p local-id=3D"7e704b3c"><strong>Nombre del requerimiento no funcional</str=
+ong></p>
+</th>
+<th data-highlight-colour=3D"#deebff" data-local-id=3D"60516421" valign=3D"=
+top" class=3D"confluenceTh">
+<p local-id=3D"3bf0d0c3"><strong>Descripci=C3=B3n</strong></p>
+</th>
+</tr>
+<tr data-local-id=3D"2d53dd6c">
+<td data-local-id=3D"4f305bd1-88fc-4f15-99bc-af68d7bcde5b" class=3D"conflue=
+nceTd">
+<p local-id=3D"2d4fb98dbd7e">RNF01</p>
+</td>
+<td data-local-id=3D"374d17b0-b5e0-4871-8cb2-019412f226f9" class=3D"conflue=
+nceTd">
+<p local-id=3D"eb71463cf586">Mecanismo para la ejecuci=C3=B3n manual del pr=
+oceso batch</p>
+</td>
+<td data-local-id=3D"7f21290d-f820-4ef9-8b9b-3bc0ae61bdd8" class=3D"conflue=
+nceTd">
+<p local-id=3D"25a2fcb2f232">Tomar en cuenta en el dise=C3=B1o del proceso =
+batch la posibilidad de que este pueda ser ejecutado en cualquier momento d=
+e forma manual por un operador.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p local-id=3D"4ad88ca9abcd"></p>
+    </div>
+</body>
+</html>
+------=_Part_46_1078413285.1796343543425--
